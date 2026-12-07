@@ -1,0 +1,104 @@
+<p align="center">
+  <img src="assets/banner.png" alt="English Journey" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://altinolukk.github.io/english-journey/"><img src="https://img.shields.io/badge/🌐_Siteyi_aç-altinolukk.github.io-1c1b18?style=for-the-badge" alt="Siteyi aç"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ünite-5%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/soru-500%2B-2346a8?style=flat-square" alt="Soru">
+  <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
+  <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
+  <img src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-a8641a?style=flat-square" alt="Lisans">
+</p>
+
+<p align="center">
+  <b>Her gün bir ünite.</b> İngilizce grameri Türkçe anlatımlı çalışma kitapları<br>
+  ve tarayıcıda çözülen interaktif sorularla adım adım öğrenme arşivim.
+</p>
+
+---
+
+## 📈 İlerleme
+
+```
+Ünite  5 / 145   ▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %3
+Soru   502       ✍️  her ünitede 80–125 soru
+```
+
+## 🗂️ Üniteler
+
+| | Ünite | Konu | 📖 Konu anlatımı | ✍️ Sorular |
+|:-:|:-:|---|:-:|:-:|
+| 🟥 | **01** | **Present Continuous** · *I am doing* | [PDF](konu-anlatimi/unit-01-present-continuous.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-01-present-continuous.html) |
+| 🟦 | **02** | **Present Simple** · *I do* | [PDF](konu-anlatimi/unit-02-present-simple.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-02-present-simple.html) |
+| 🟩 | **03** | **Continuous mı, Simple mı?** · *I am doing / I do* | [PDF](konu-anlatimi/unit-03-continuous-vs-simple.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-03-continuous-vs-simple.html) |
+| 🟪 | **04** | **Durum Fiilleri** · *know, want, like…* | [PDF](konu-anlatimi/unit-04-durum-fiilleri.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-04-durum-fiilleri.html) |
+| 🟫 | **05** | **Past Simple** · *I did* | [PDF](konu-anlatimi/unit-05-past-simple.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-05-past-simple.html) |
+
+## 📸 Önizleme
+
+<table>
+  <tr>
+    <td width="50%" align="center"><b>📖 Konu anlatımı (PDF)</b></td>
+    <td width="50%" align="center"><b>✍️ İnteraktif sorular (HTML)</b></td>
+  </tr>
+  <tr>
+    <td><img src="assets/preview-pdf.png" alt="Konu anlatımı önizleme"></td>
+    <td><img src="assets/preview-sorular.png" alt="Sorular önizleme"></td>
+  </tr>
+</table>
+
+## ✨ Neler var?
+
+**📖 Konu anlatımı (PDF)**
+- 🧠 **Önce mantık:** Kural ezberlemeden önce “bu zaman ne anlatıyor?” sorusu, zaman çizgisi çizimleriyle
+- 📝 **Yapı tabloları:** olumlu, olumsuz, soru ve kısa cevaplar
+- 🇹🇷 **Türkçe köprüler:** “-yor” ile “-di” gibi eklerin İngilizcede neye karşılık geldiği
+- ⚠️ **Tuzaklar:** Türk öğrencilerin en sık yaptığı hatalar, yanlış ve doğru hali yan yana
+- 📌 **Tek sayfada özet:** sınav öncesi hızlı tekrar için
+
+**✍️ İnteraktif sorular (HTML)**
+
+| Soru tipi | | Soru tipi | |
+|---|:-:|---|:-:|
+| Boşluk doldurma | ✏️ | Eşleştirme | 🔗 |
+| Çoktan seçmeli | 🔘 | Kelimelerle cümle kurma | 🧩 |
+| Cümle içinde seçim | 🔀 | Hatalı kelimeyi bulma | 🔍 |
+| Doğru / Yanlış | ✅ | Okuma parçası | 📰 |
+| Soru ve olumsuz cümle kurma | ❓ | Türkçe → İngilizce çeviri | 🌍 |
+
+- 💬 Her cevaptan sonra **neden doğru ya da yanlış olduğunun Türkçe açıklaması**
+- ⌨️ **Enter** ile kontrol et, ekran otomatik olarak sonraki soruya kaysın
+- 📊 Bölüm bölüm puan tablosu ve ilerleme çubuğu
+- 📴 Tek dosya, **internet olmadan da çalışır**
+
+## 🚀 Nasıl kullanılır?
+
+1. **Oku:** Ünitenin konu anlatımı PDF'ini aç, mantığı ve tuzakları oku.
+2. **Çöz:** Soruları tarayıcıda çöz. Cevabı yaz, **Enter**'a bas.
+3. **Tekrar et:** Kırmızı çerçeveli soruların açıklamalarını tekrar oku, özet sayfasına dön.
+
+## 📁 Klasör yapısı
+
+```
+english-journey/
+├── index.html              ← ana sayfa (GitHub Pages)
+├── konu-anlatimi/          ← her ünitenin PDF çalışma kitabı
+│   └── unit-XX-konu.pdf
+├── sorular/                ← her ünitenin interaktif soru sayfası
+│   └── unit-XX-konu.html
+└── assets/                 ← README görselleri
+```
+
+## 📌 Not
+
+Ünite sırası Raymond Murphy'nin *English Grammar in Use* kitabını takip eder. Bu materyallerin kitapla ya da Cambridge University Press ile **resmî bir bağlantısı yoktur** ve kitabın içeriğini içermez. Açıklamalar ve örnek cümleler bu proje için yazılmıştır. Materyaller yapay zekâ (Claude) yardımıyla hazırlandı. Bir hata görürsen [issue](../../issues) açabilirsin. 🙏
+
+## 📄 Lisans
+
+[CC BY-NC 4.0](LICENSE): kaynak göstererek ve ticari olmayan amaçlarla kullanabilir, paylaşabilir ve uyarlayabilirsin.
+
+<p align="center"><sub>🇬🇧 Bir gün bir ünite, bir yıl sonra bambaşka bir İngilizce.</sub></p>
