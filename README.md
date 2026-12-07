@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://altinolukk.github.io/english-journey/"><img src="https://img.shields.io/badge/🌐_Siteyi_aç-altinolukk.github.io-1c1b18?style=for-the-badge" alt="Siteyi aç"></a>
+  <a href="https://altinolukk.github.io/english-journey/"><img src="https://img.shields.io/badge/Siteyi_aç-altinolukk.github.io-1c1b18?style=for-the-badge" alt="Siteyi aç"></a>
 </p>
 
 <p align="center">
@@ -21,11 +21,11 @@
 
 ---
 
-## 📈 İlerleme
+## İlerleme
 
 ```
 Ünite  5 / 145   ▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %3
-Soru   502       ✍️  her ünitede 80–125 soru
+Soru   502
 ```
 
 ## 🗂️ Üniteler
@@ -51,37 +51,37 @@ Soru   502       ✍️  her ünitede 80–125 soru
   </tr>
 </table>
 
-## ✨ Neler var?
+## Neler var?
 
-**📖 Konu anlatımı (PDF)**
-- 🧠 **Önce mantık:** Kural ezberlemeden önce “bu zaman ne anlatıyor?” sorusu, zaman çizgisi çizimleriyle
-- 📝 **Yapı tabloları:** olumlu, olumsuz, soru ve kısa cevaplar
-- 🇹🇷 **Türkçe köprüler:** “-yor” ile “-di” gibi eklerin İngilizcede neye karşılık geldiği
-- ⚠️ **Tuzaklar:** Türk öğrencilerin en sık yaptığı hatalar, yanlış ve doğru hali yan yana
-- 📌 **Tek sayfada özet:** sınav öncesi hızlı tekrar için
+**Konu anlatımı (PDF)**
+- **Önce mantık:** Kural ezberlemeden önce “bu zaman ne anlatıyor?” sorusu, zaman çizgisi çizimleriyle
+- **Yapı tabloları:** olumlu, olumsuz, soru ve kısa cevaplar
+- **Türkçe köprüler:** “-yor” ile “-di” gibi eklerin İngilizcede neye karşılık geldiği
+- **Tuzaklar:** Türk öğrencilerin en sık yaptığı hatalar, yanlış ve doğru hali yan yana
+- **Tek sayfada özet:** sınav öncesi hızlı tekrar için
 
-**✍️ İnteraktif sorular (HTML)**
+**İnteraktif sorular (HTML)**
 
-| Soru tipi | | Soru tipi | |
-|---|:-:|---|:-:|
-| Boşluk doldurma | ✏️ | Eşleştirme | 🔗 |
-| Çoktan seçmeli | 🔘 | Kelimelerle cümle kurma | 🧩 |
-| Cümle içinde seçim | 🔀 | Hatalı kelimeyi bulma | 🔍 |
-| Doğru / Yanlış | ✅ | Okuma parçası | 📰 |
-| Soru ve olumsuz cümle kurma | ❓ | Türkçe → İngilizce çeviri | 🌍 |
+| Soru tipleri | |
+|---|---|
+| Boşluk doldurma | Eşleştirme |
+| Çoktan seçmeli | Kelimelerle cümle kurma |
+| Cümle içinde seçim | Hatalı kelimeyi bulma |
+| Doğru / Yanlış | Okuma parçası |
+| Soru ve olumsuz cümle kurma | Türkçe → İngilizce çeviri |
 
-- 💬 Her cevaptan sonra **neden doğru ya da yanlış olduğunun Türkçe açıklaması**
-- ⌨️ **Enter** ile kontrol et, ekran otomatik olarak sonraki soruya kaysın
-- 📊 Bölüm bölüm puan tablosu ve ilerleme çubuğu
-- 📴 Tek dosya, **internet olmadan da çalışır**
+- Her cevaptan sonra **neden doğru ya da yanlış olduğunun Türkçe açıklaması**
+- **Enter** ile kontrol et, ekran otomatik olarak sonraki soruya kaysın
+- Bölüm bölüm puan tablosu ve ilerleme çubuğu
+- Tek dosya, **internet olmadan da çalışır**
 
-## 🚀 Nasıl kullanılır?
+## Nasıl kullanılır?
 
 1. **Oku:** Ünitenin konu anlatımı PDF'ini aç, mantığı ve tuzakları oku.
 2. **Çöz:** Soruları tarayıcıda çöz. Cevabı yaz, **Enter**'a bas.
 3. **Tekrar et:** Kırmızı çerçeveli soruların açıklamalarını tekrar oku, özet sayfasına dön.
 
-## 📁 Klasör yapısı
+## Klasör yapısı
 
 ```
 english-journey/
@@ -93,12 +93,12 @@ english-journey/
 └── assets/                 ← README görselleri
 ```
 
-## 📌 Not
+## Not
 
-Ünite sırası Raymond Murphy'nin *English Grammar in Use* kitabını takip eder. Bu materyallerin kitapla ya da Cambridge University Press ile **resmî bir bağlantısı yoktur** ve kitabın içeriğini içermez. Açıklamalar ve örnek cümleler bu proje için yazılmıştır. Materyaller yapay zekâ (Claude) yardımıyla hazırlandı. Bir hata görürsen [issue](../../issues) açabilirsin. 🙏
+Ünite sırası Raymond Murphy'nin *English Grammar in Use* kitabını takip eder. Bu materyallerin kitapla ya da Cambridge University Press ile **resmî bir bağlantısı yoktur** ve kitabın içeriğini içermez. Açıklamalar ve örnek cümleler bu proje için yazılmıştır. Materyaller yapay zekâ (Claude) yardımıyla hazırlandı. Bir hata görürsen [issue](../../issues) açabilirsin.
 
-## 📄 Lisans
+## Lisans
 
 [CC BY-NC 4.0](LICENSE): kaynak göstererek ve ticari olmayan amaçlarla kullanabilir, paylaşabilir ve uyarlayabilirsin.
 
-<p align="center"><sub>🇬🇧 Bir gün bir ünite, bir yıl sonra bambaşka bir İngilizce.</sub></p>
+<p align="center"><sub>Her gün bir ünite, bir yıl sonra bambaşka bir İngilizce.</sub></p>
