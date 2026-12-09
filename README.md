@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ünite-7%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
-  <img src="https://img.shields.io/badge/soru-700%2B-2346a8?style=flat-square" alt="Soru">
+  <img src="https://img.shields.io/badge/ünite-8%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/soru-800%2B-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
   <img src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-a8641a?style=flat-square" alt="Lisans">
@@ -24,8 +24,8 @@
 ## İlerleme
 
 ```
-Ünite  7 / 145   ▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %5
-Soru   713
+Ünite  8 / 145   ▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %6
+Soru   822
 ```
 
 ## 🗂️ Üniteler
@@ -39,6 +39,7 @@ Soru   713
 | 🟫 | **05** | **Past Simple** · *I did* | [PDF](konu-anlatimi/unit-05-past-simple.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-05-past-simple.html) |
 | 🟦 | **06** | **Past Continuous** · *I was doing* | [PDF](konu-anlatimi/unit-06-past-continuous.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-06-past-continuous.html) |
 | 🟥 | **07** | **Present Perfect 1** · *I have done* | [PDF](konu-anlatimi/unit-07-present-perfect-1.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-07-present-perfect-1.html) |
+| 🟩 | **08** | **Present Perfect 2** · *Have you ever…?* | [PDF](konu-anlatimi/unit-08-present-perfect-2.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-08-present-perfect-2.html) |
 
 ## 📸 Önizleme
 
