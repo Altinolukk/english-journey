@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ünite-10%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
-  <img src="https://img.shields.io/badge/soru-1000%2B-2346a8?style=flat-square" alt="Soru">
+  <img src="https://img.shields.io/badge/ünite-11%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/soru-1100%2B-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
   <img src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-a8641a?style=flat-square" alt="Lisans">
@@ -24,8 +24,8 @@
 ## İlerleme
 
 ```
-Ünite 10 / 145   ▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %7
-Soru   1003
+Ünite 11 / 145   ▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %8
+Soru   1099
 ```
 
 ## 🗂️ Üniteler
@@ -42,6 +42,7 @@ Soru   1003
 | 🟩 | **08** | **Present Perfect 2** · *Have you ever…?* | [PDF](konu-anlatimi/unit-08-present-perfect-2.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-08-present-perfect-2.html) |
 | 🟦 | **09** | **Present Perfect Continuous** · *I have been doing* | [PDF](konu-anlatimi/unit-09-present-perfect-continuous.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-09-present-perfect-continuous.html) |
 | 🟫 | **10** | **Been doing mı, done mı?** · *I have been doing / I have done* | [PDF](konu-anlatimi/unit-10-been-doing-vs-done.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-10-been-doing-vs-done.html) |
+| ⬛ | **11** | **How long have you (been)…?** · *20 yıldır evliler* | [PDF](konu-anlatimi/unit-11-how-long.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-11-how-long.html) |
 
 ## 📸 Önizleme
 
