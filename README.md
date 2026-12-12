@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ünite-18%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/ünite-19%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
   <img src="https://img.shields.io/badge/soru-1200%2B-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
@@ -24,8 +24,8 @@
 ## İlerleme
 
 ```
-Ünite 18 / 145   ▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %12
-Soru   1676
+Ünite 19 / 145   ▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %13
+Soru   1748
 ```
 
 ## 🗂️ Üniteler
@@ -50,6 +50,7 @@ Soru   1676
 | 🟪 | **16** | **Past Perfect Continuous (I had been doing)** · *o ana kadar süregelen* | [PDF](konu-anlatimi/unit-16-past-perfect-continuous.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-16-past-perfect-continuous.html) |
 | 🟩 | **17** | **have ve have got** · *sahip olmak mı, yapmak mı?* | [PDF](konu-anlatimi/unit-17-have-and-have-got.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-17-have-and-have-got.html) |
 | 🟦 | **18** | **used to (do)** · *eskiden öyleydi, artık değil* | [PDF](konu-anlatimi/unit-18-used-to.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-18-used-to.html) |
+| 🟦 | **19** | **Gelecek için I am doing / I do** · *ajanda mı, tarife mi?* | [PDF](konu-anlatimi/unit-19-present-for-future.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-19-present-for-future.html) |
 
 ## Ek çalışmalar
 
