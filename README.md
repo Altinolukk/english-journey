@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ünite-16%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/ünite-17%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
   <img src="https://img.shields.io/badge/soru-1200%2B-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
@@ -24,8 +24,8 @@
 ## İlerleme
 
 ```
-Ünite 16 / 145   ▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %11
-Soru   1522
+Ünite 17 / 145   ▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %12
+Soru   1603
 ```
 
 ## 🗂️ Üniteler
@@ -48,6 +48,7 @@ Soru   1522
 | 🟩 | **14** | **I have done mı, I did mi? (2)** · *bitti mi, bitmedi mi?* | [PDF](konu-anlatimi/unit-14-present-perfect-vs-past-2.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-14-present-perfect-vs-past-2.html) |
 | 🟧 | **15** | **Past Perfect (I had done)** · *geçmişin de geçmişi* | [PDF](konu-anlatimi/unit-15-past-perfect.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-15-past-perfect.html) |
 | 🟪 | **16** | **Past Perfect Continuous (I had been doing)** · *o ana kadar süregelen* | [PDF](konu-anlatimi/unit-16-past-perfect-continuous.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-16-past-perfect-continuous.html) |
+| 🟩 | **17** | **have ve have got** · *sahip olmak mı, yapmak mı?* | [PDF](konu-anlatimi/unit-17-have-and-have-got.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-17-have-and-have-got.html) |
 
 ## 📸 Önizleme
 
