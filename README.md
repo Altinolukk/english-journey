@@ -51,6 +51,12 @@ Soru   1676
 | 🟩 | **17** | **have ve have got** · *sahip olmak mı, yapmak mı?* | [PDF](konu-anlatimi/unit-17-have-and-have-got.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-17-have-and-have-got.html) |
 | 🟦 | **18** | **used to (do)** · *eskiden öyleydi, artık değil* | [PDF](konu-anlatimi/unit-18-used-to.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-18-used-to.html) |
 
+## Ek çalışmalar
+
+| | Çalışma | |
+|---|---|---|
+| 🟥 | **Düzensiz Fiiller · V2 & V3** · *80 fiil; kartlar, yazarak test (sadece V2 / sadece V3 / ikisi), seçmeli quiz, gruplu tablo* | [Aç →](https://altinolukk.github.io/english-journey/ekler/duzensiz-fiiller.html) |
+
 ## 📸 Önizleme
 
 <table>
@@ -103,6 +109,7 @@ english-journey/
 │   └── unit-XX-konu.pdf
 ├── sorular/                ← her ünitenin interaktif soru sayfası
 │   └── unit-XX-konu.html
+├── ekler/                  ← ek çalışmalar (düzensiz fiiller vb.)
 └── assets/                 ← README görselleri
 ```
 
