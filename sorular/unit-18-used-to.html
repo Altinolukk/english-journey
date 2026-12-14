@@ -333,7 +333,9 @@ const SECTIONS = [
     {q:'I didn\'t use to like olives.', o:['Zeytini hiç sevmem.','Eskiden zeytin sevmezdim (artık seviyorum).','Zeytin sevmeyi bıraktım.'], a:1, ex:'Eskiden sevmezdi, artık seviyor.'},
     {q:'Did you use to walk to school?', o:['Okula yürüyerek mi gidiyorsun?','Eskiden okula yürüyerek mi giderdin?','Okula yürüyecek misin?'], a:1, ex:'Soru: Did you use to…?'},
     {q:'There used to be a tree here.', o:['Burada bir ağaç var.','Eskiden burada bir ağaç vardı.','Burada bir ağaç olacak.'], a:1, ex:'there used to be = eskiden vardı.'},
-    {q:'I\'m used to living alone.', o:['Eskiden yalnız yaşardım.','Yalnız yaşamaya alışkınım.','Yalnız yaşamak istiyorum.'], a:1, ex:'be used to -ing = alışkın olmak.'}
+    {q:'I\'m used to living alone.', o:['Eskiden yalnız yaşardım.','Yalnız yaşamaya alışkınım.','Yalnız yaşamak istiyorum.'], a:1, ex:'be used to -ing = alışkın olmak.'},
+    {q:'My grandmother used to make bread every Sunday.', o:['Her pazar ekmek yapar.','Eskiden her pazar ekmek yapardı.','Pazar günü ekmek yapacak.'], a:1, ex:'Eski alışkanlık.'},
+    {q:'Where did you use to live?', o:['Eskiden nerede yaşardın?','Nerede yaşıyorsun?','Nerede yaşamaya alıştın?'], a:0, ex:'Did you use to…? = eskiden…?'}
   ]},
 { id:'s2', title:'used to ile Yaz', level:1, type:'fill',
   desc:'Parantezdeki fiili used to ile yaz.',
@@ -344,7 +346,10 @@ const SECTIONS = [
     {s:'We ___ in a small town, but now we live in İstanbul.', h:'live', a:['used to live'], ex:'used to live.'},
     {s:'My dad ___ a lot, but he stopped ten years ago.', h:'smoke', a:['used to smoke'], ex:'used to smoke.'},
     {s:'I ___ Burak was rude, but now I know he\'s just shy.', h:'think', a:['used to think'], ex:'used to think.'},
-    {s:'There ___ three bakeries on our street.', h:'be', a:['used to be'], ex:'there used to be.'}
+    {s:'There ___ three bakeries on our street.', h:'be', a:['used to be'], ex:'there used to be.'},
+    {s:'My brother ___ his room, but now it\'s always tidy.', h:'never / clean', a:['never used to clean'], ex:'never used to clean.'},
+    {s:'People ___ letters. Now they send messages.', h:'write', a:['used to write'], ex:'used to write.'},
+    {s:'Mert ___ in a bank before he became a teacher.', h:'work', a:['used to work'], ex:'used to work.'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'used mı, use mu? yalın fiil mi, -ing mi?',
@@ -367,7 +372,10 @@ const SECTIONS = [
     {s:'I ___ coffee, but now I drink it every morning.', h:'not / like', a:['did not use to like','never used to like','used not to like'], ex:'didn\'t use to like.'},
     {s:'He used to be very shy, but now he ___ very confident.', h:'be', a:['is'], ex:'Şimdi → is.'},
     {s:'We ___ a dog, but now we have two cats.', h:'have', a:['used to have'], ex:'used to have.'},
-    {s:'My mum used to work in a bank. Now she ___ at home.', h:'work', a:['works'], ex:'Şimdi → works.'}
+    {s:'My mum used to work in a bank. Now she ___ at home.', h:'work', a:['works'], ex:'Şimdi → works.'},
+    {s:'I used to walk to school. Now I ___ the bus.', h:'take', a:['take'], ex:'Şimdi → take.'},
+    {s:'Deniz ___ glasses, but she had an eye operation last year.', h:'wear', a:['used to wear'], ex:'Eskiden → used to wear.'},
+    {s:'This road used to be very quiet. Now it ___ very busy.', h:'be', a:['is'], ex:'Şimdi → is.'}
   ]},
 { id:'s5', title:'Soru ve Olumsuz Kur', level:2, type:'write',
   desc:'Verilen kelimelerle used to cümlesi kur. (did / didn\'t varsa use!)',
@@ -396,7 +404,9 @@ const SECTIONS = [
     {s:'I live alone. I {used to live|\'m used to living} alone, so it isn\'t strange for me.', a:1, ex:'Alışkınım → \'m used to living.'},
     {s:'Nurses {are used to working|used to work} at night. It\'s normal for them.', a:0, ex:'Alışkınlar → are used to working.'},
     {s:'My mum {used to work|is used to working} at night, but now she has a day job.', a:0, ex:'Eskiden → used to work.'},
-    {s:'I\'m used to {get|getting} up early.', a:1, ex:'be used to + -ing.'}
+    {s:'I\'m used to {get|getting} up early.', a:1, ex:'be used to + -ing.'},
+    {s:'At first the noise was terrible, but now I {used to|\'m used to} it.', a:1, ex:'Alışkınım → \'m used to.'},
+    {s:'When I was a child, I {used to sleep|was used to sleeping} with the light on.', a:0, ex:'Eski alışkanlık → used to sleep.'}
   ]},
 { id:'s8', title:'Eşleştirme', level:2, type:'match',
   desc:'Eskiyi şimdiyle eşleştir.',
@@ -417,7 +427,8 @@ const SECTIONS = [
     {tiles:['Did','you','use to','live','here?'], a:['Did you use to live here?'], tr:'Eskiden burada mı yaşardın?', ex:'Did … use to.'},
     {tiles:['She','didn\'t','use to','wear','glasses.'], a:['She didn\'t use to wear glasses.'], tr:'Eskiden gözlük takmazdı.', ex:'didn\'t use to.'},
     {tiles:['There','used to','be','a park','here.'], a:['There used to be a park here.'], tr:'Eskiden burada bir park vardı.', ex:'there used to be.'},
-    {tiles:['I\'m','used to','getting','up','early.'], a:['I\'m used to getting up early.'], tr:'Erken kalkmaya alışkınım.', ex:'be used to + -ing.'}
+    {tiles:['I\'m','used to','getting','up','early.'], a:['I\'m used to getting up early.'], tr:'Erken kalkmaya alışkınım.', ex:'be used to + -ing.'},
+    {tiles:['What','did','you','use to','do','at weekends?'], a:['What did you use to do at weekends?'], tr:'Hafta sonları ne yapardın?', ex:'What did … use to?'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -428,7 +439,9 @@ const SECTIONS = [
     {t:['I','use to','get up','at 7 every day.'], w:1, fix:'I <b>usually</b> get up at 7 every day.', ex:'Şimdi için used to yok.'},
     {t:['I','used to go','to Paris','in 2019.'], w:1, fix:'I <b>went</b> to Paris in 2019.', ex:'Tek seferlik → Past Simple.'},
     {t:['I\'m','used to','get up','early.'], w:2, fix:'I\'m used to <b>getting</b> up early.', ex:'be used to + -ing.'},
-    {t:['We','used to live','there','for ten years.'], w:1, fix:'We <b>lived</b> there for ten years.', ex:'Süre belli → Past Simple.'}
+    {t:['We','used to live','there','for ten years.'], w:1, fix:'We <b>lived</b> there for ten years.', ex:'Süre belli → Past Simple.'},
+    {t:['There','use to','be','a cinema here.'], w:1, fix:'There <b>used to</b> be a cinema here.', ex:'Olumlu → used.'},
+    {t:['She','used to','be lived','in Germany.'], w:2, fix:'She used to <b>live</b> in Germany.', ex:'used to + yalın fiil.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle dilbilgisi açısından doğru mu?',
@@ -440,7 +453,9 @@ const SECTIONS = [
     {s:'My brother uses to play video games all day.', ok:false, fix:'My brother plays video games all day.', ex:'Şimdi → Present Simple.'},
     {s:'There used to be a lake here, but it dried up.', ok:true, ex:'Doğru.'},
     {s:'I used to visit London three times.', ok:false, fix:'I visited London three times.', ex:'Kaç kez → Past Simple.'},
-    {s:'She\'s used to working long hours.', ok:true, ex:'Doğru. Alışkın.'}
+    {s:'She\'s used to working long hours.', ok:true, ex:'Doğru. Alışkın.'},
+    {s:'Did your grandparents use to have a garden?', ok:true, ex:'Doğru.'},
+    {s:'I used to went to the cinema every Friday.', ok:false, fix:'I used to go to the cinema every Friday.', ex:'used to + yalın fiil.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Dedemin köyü: eskiden ve şimdi. Doğru hâli yaz.',
@@ -453,7 +468,11 @@ const SECTIONS = [
       ' five kilometres to school. Today the village ', {h:'have',a:['has','has got'],ex:'Şimdi → has.'},
       ' a new road and most young people ', {h:'live',a:['live'],ex:'Şimdi → live.'},
       ' in cities. My grandfather lives with us in İstanbul now, but he still ', {h:'not / be',a:['is not'],ex:'Şimdi → isn\'t.'},
-      ' used to the noise of the city!'
+      ' used to the noise of the city!',
+      ' He ', {h:'never / complain',a:['never used to complain'],ex:'Köyde eskiden → never used to complain.'},
+      ' about noise in the village. Every night he tells me: “When I was young, we ', {h:'not / have',a:['did not use to have','did not have','never used to have'],ex:'Eski durum → didn\'t use to have.'},
+      ' phones, but we ', {h:'be',a:['were','used to be'],ex:'Eski durum → were / used to be.'},
+      ' happy.”'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -464,7 +483,9 @@ const SECTIONS = [
     {p:'Eskiden kahve sevmezdim.', a:['I didn\'t use to like coffee.','I did not use to like coffee.','I never used to like coffee.','I used not to like coffee.'], ex:'didn\'t use to like.'},
     {p:'Çocukken çok tatlı yer miydin?', a:['Did you use to eat a lot of sweets when you were a child?','When you were a child, did you use to eat a lot of sweets?','Did you use to eat lots of sweets when you were a child?','Did you use to eat a lot of sweets when you were a kid?'], ex:'Did you use to…?'},
     {p:'Eskiden burada bir park vardı.', a:['There used to be a park here.'], ex:'There used to be.'},
-    {p:'Erken kalkmaya alışkınım.', a:['I\'m used to getting up early.','I am used to getting up early.','I\'m used to waking up early.','I am used to waking up early.'], ex:'be used to + -ing.'}
+    {p:'Erken kalkmaya alışkınım.', a:['I\'m used to getting up early.','I am used to getting up early.','I\'m used to waking up early.','I am used to waking up early.'], ex:'be used to + -ing.'},
+    {p:'Eskiden nerede yaşardın?', a:['Where did you use to live?'], ex:'Where did you use to live?'},
+    {p:'Dedem eskiden çok sigara içerdi ama on yıl önce bıraktı.', a:['My grandfather used to smoke a lot, but he stopped ten years ago.','My grandfather used to smoke a lot but he stopped ten years ago.','My grandfather used to smoke a lot, but he quit ten years ago.','My grandad used to smoke a lot, but he stopped ten years ago.','My grandfather used to smoke a lot, but he gave up ten years ago.'], ex:'used to smoke.'}
   ]}
 ];
 
