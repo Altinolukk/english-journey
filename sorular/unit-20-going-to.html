@@ -335,7 +335,9 @@ const SECTIONS = [
     {s:'___ anything? — No, I\'m not hungry.', h:'you / eat', a:['Are you going to eat'], ex:'Are you going to eat…?'},
     {s:'What ___ with all that money?', h:'Kaan / do', a:['is Kaan going to do'], ex:'What is Kaan going to do…?'},
     {s:'They ___ to the party. They\'re too tired.', h:'not / come', a:['are not going to come'], ex:'They aren\'t going to come.'},
-    {s:'He ___ for a new job. He hates this one.', h:'look', a:['is going to look'], ex:'He\'s going to look.'}
+    {s:'He ___ for a new job. He hates this one.', h:'look', a:['is going to look'], ex:'He\'s going to look.'},
+    {s:'My parents ___ their kitchen next month.', h:'repaint', a:['are going to repaint'], ex:'are going to repaint.'},
+    {s:'Where ___ on holiday this year?', h:'you / go', a:['are you going to go','are you going'], ex:'are you going to go (ya da kısaca are you going).'}
   ]},
 { id:'s2', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'Kalıbın doğru hâlini seç.',
@@ -345,7 +347,9 @@ const SECTIONS = [
     {s:'He\'s going to {play|plays} tennis tomorrow.', a:0, ex:'to + yalın fiil.'},
     {s:'What {you are|are you} going to do?', a:1, ex:'Soru → are you.'},
     {s:'{Is|Are} your parents going to visit you?', a:1, ex:'your parents → Are.'},
-    {s:'We {aren\'t|don\'t} going to stay long.', a:0, ex:'aren\'t going to.'}
+    {s:'We {aren\'t|don\'t} going to stay long.', a:0, ex:'aren\'t going to.'},
+    {s:'It\'s {going to|going} snow tonight.', a:0, ex:'going to + yalın fiil.'},
+    {s:'{Are|Do} you going to help me?', a:0, ex:'Are you going to…?'}
   ]},
 { id:'s3', title:'Niyet mi, İşaret mi?', level:1, type:'mcq',
   desc:'going to burada ne anlatıyor?',
@@ -355,7 +359,9 @@ const SECTIONS = [
     {q:'Careful! You\'re going to fall!', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:1, ex:'Şu an tehlikeli durumdasın → tahmin.'},
     {q:'We\'re going to have a baby!', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:1, ex:'Hamilelik şu an var → olacak olan belli.'},
     {q:'She\'s going to learn Spanish next year.', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:0, ex:'Karar → niyet.'},
-    {q:'The traffic is terrible. We\'re going to be late.', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:1, ex:'Trafik şu an kötü → tahmin.'}
+    {q:'The traffic is terrible. We\'re going to be late.', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:1, ex:'Trafik şu an kötü → tahmin.'},
+    {q:'Mert has bought paint. He\'s going to paint his room.', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:0, ex:'Karar → niyet.'},
+    {q:'The ice is very thin. It\'s going to break!', o:['Niyet (karar verdim)','Şimdiki işaretten tahmin'], a:1, ex:'Şu anki durum → tahmin.'}
   ]},
 { id:'s4', title:'Ne Olacak?', level:2, type:'write',
   desc:'Duruma bak ve going to ile ne olacağını yaz. (Parantezdeki kelimeleri kullan.)',
@@ -364,7 +370,10 @@ const SECTIONS = [
     {p:'The glass is on the edge of the table. <b>(it / fall)</b>', a:['It\'s going to fall.','It is going to fall.'], ex:'It\'s going to fall.'},
     {p:'It\'s 8:55 and the exam starts at 9. You\'re still at home. <b>(I / be / late)</b>', a:['I\'m going to be late.','I am going to be late.'], ex:'I\'m going to be late.'},
     {p:'Emre isn\'t looking where he\'s going. There\'s a door in front of him. <b>(he / walk into / the door)</b>', a:['He\'s going to walk into the door.','He is going to walk into the door.'], ex:'He\'s going to walk into the door.'},
-    {p:'I feel terrible. <b>(I / be / sick)</b>', a:['I\'m going to be sick.','I am going to be sick.'], ex:'I\'m going to be sick.'}
+    {p:'I feel terrible. <b>(I / be / sick)</b>', a:['I\'m going to be sick.','I am going to be sick.'], ex:'I\'m going to be sick.'},
+    {p:'Your friend is driving very fast and there\'s a tight bend ahead. <b>(we / crash)</b>', a:['We\'re going to crash!','We are going to crash!','We\'re going to crash.','We are going to crash.'], ex:'We\'re going to crash.'},
+    {p:'The battery on your phone shows 1%. <b>(it / die)</b>', a:['It\'s going to die.','It is going to die.'], ex:'It\'s going to die.'},
+    {p:'Selin is carrying too many plates. <b>(she / drop / them)</b>', a:['She\'s going to drop them.','She is going to drop them.'], ex:'She\'s going to drop them.'}
   ]},
 { id:'s5', title:'am doing mı, going to mu?', level:2, type:'choice2',
   desc:'Ayarlanmış plan → am doing · sadece karar → going to. (Fark küçük; burada en doğalını seç.)',
@@ -372,7 +381,9 @@ const SECTIONS = [
     {s:'I\'ve decided to sell my bike. I {put|\'m going to put} an advert online tonight.', a:1, ex:'Karar verildi → \'m going to put. (Present Simple gelecek planı için olmaz.)'},
     {s:'“Your car is dirty.” “I know. I {\'m washing|\'m going to wash} it.”', a:1, ex:'Karar, henüz ayarlanmadı → going to wash.'},
     {s:'I\'ve decided: I {\'m going to stop|\'m stopping} eating sugar.', a:0, ex:'Karar / niyet → going to stop.'},
-    {s:'Look at that man on the ladder! He {\'s falling|\'s going to fall}!', a:1, ex:'Şimdiki işaretten tahmin → \'s going to fall.'}
+    {s:'Look at that man on the ladder! He {\'s falling|\'s going to fall}!', a:1, ex:'Şimdiki işaretten tahmin → \'s going to fall.'},
+    {s:'“Why are you taking your coat?” “I {\'m going to buy|buy} some milk.”', a:0, ex:'Karar → \'m going to buy.'},
+    {s:'Look at that baby\'s face! She {\'s going to cry|cries}!', a:0, ex:'Şimdiki işaret → \'s going to cry.'}
   ]},
 { id:'s6', title:'was going to', level:2, type:'fill',
   desc:'Niyet vardı ama olmadı → was / were going to.',
@@ -382,7 +393,10 @@ const SECTIONS = [
     {s:'I ___ you yesterday, but I forgot. Sorry!', h:'call', a:['was going to call'], ex:'was going to call.'},
     {s:'I thought it ___, but the sun came out.', h:'rain', a:['was going to rain'], ex:'Gerçekleşmeyen tahmin → was going to rain.'},
     {s:'They ___ a new car, but it was too expensive.', h:'buy', a:['were going to buy'], ex:'were going to buy.'},
-    {s:'I was just ___ the door when the phone rang.', h:'open', a:['going to open'], ex:'was just going to open.'}
+    {s:'I was just ___ the door when the phone rang.', h:'open', a:['going to open'], ex:'was just going to open.'},
+    {s:'Kaan ___ to the party, but he felt ill.', h:'come', a:['was going to come'], ex:'was going to come.'},
+    {s:'We ___ a barbecue, but it rained all day.', h:'have', a:['were going to have'], ex:'were going to have.'},
+    {s:'I ___ you a message, but my phone died.', h:'send', a:['was going to send'], ex:'was going to send.'}
   ]},
 { id:'s7', title:'Eşleştirme', level:2, type:'match',
   desc:'Durumu sonucuyla eşleştir.',
@@ -403,7 +417,8 @@ const SECTIONS = [
     {tiles:['It\'s','going to','rain.'], a:['It\'s going to rain.'], tr:'Yağmur yağacak.', ex:'İşaret.'},
     {tiles:['What','are','you','going to','do?'], a:['What are you going to do?'], tr:'Ne yapacaksın?', ex:'Soru.'},
     {tiles:['She','isn\'t','going to','come.'], a:['She isn\'t going to come.'], tr:'Gelmeyecek.', ex:'Olumsuz.'},
-    {tiles:['We','were','going to','fly,','but','we','drove.'], a:['We were going to fly, but we drove.'], tr:'Uçacaktık ama arabayla gittik.', ex:'was going to.'}
+    {tiles:['We','were','going to','fly,','but','we','drove.'], a:['We were going to fly, but we drove.'], tr:'Uçacaktık ama arabayla gittik.', ex:'was going to.'},
+    {tiles:['I','was','just','going to','call','you!'], a:['I was just going to call you!'], tr:'Tam seni arayacaktım!', ex:'was just going to.'}
   ]},
 { id:'s9', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -413,7 +428,10 @@ const SECTIONS = [
     {t:['What','you are','going to','do?'], w:1, fix:'What <b>are you</b> going to do?', ex:'Soru sırası.'},
     {t:['I\'m','going to call','you yesterday,','but I forgot.'], w:0, fix:'I <b>was</b> going to call you yesterday, but I forgot.', ex:'Gerçekleşmeyen niyet → was.'},
     {t:['Look at the sky!','It','will going to','rain.'], w:2, fix:'<b>It\'s going to</b> rain.', ex:'will + going to olmaz.'},
-    {t:['He\'s','going to','plays','football.'], w:2, fix:'He\'s going to <b>play</b> football.', ex:'to + yalın fiil.'}
+    {t:['He\'s','going to','plays','football.'], w:2, fix:'He\'s going to <b>play</b> football.', ex:'to + yalın fiil.'},
+    {t:['Are','you','going','visit your aunt?'], w:3, fix:'Are you going <b>to visit</b> your aunt?', ex:'going to + yalın fiil (to unutulmaz).'},
+    {t:['They','was going to','travel,','but they stayed home.'], w:1, fix:'They <b>were going to</b> travel, but they stayed home.', ex:'they → were.'},
+    {t:['Look out!','The car','is going hit','the dog!'], w:2, fix:'The car <b>is going to hit</b> the dog!', ex:'going to + yalın fiil.'}
   ]},
 { id:'s10', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle doğru ve doğal mı?',
@@ -424,7 +442,10 @@ const SECTIONS = [
     {s:'I\'m going to the gym after work.', ok:true, ex:'Doğru. going to go yerine kısa hâl.'},
     {s:'Careful! That dog is going to bite you!', ok:true, ex:'Doğru. Şimdiki işaret.'},
     {s:'We are going to visited my grandparents.', ok:false, fix:'We are going to visit my grandparents.', ex:'to + yalın fiil.'},
-    {s:'Last year I am going to learn the guitar, but I didn\'t have time.', ok:false, fix:'Last year I was going to learn the guitar, but I didn\'t have time.', ex:'Geçmiş niyet → was going to.'}
+    {s:'Last year I am going to learn the guitar, but I didn\'t have time.', ok:false, fix:'Last year I was going to learn the guitar, but I didn\'t have time.', ex:'Geçmiş niyet → was going to.'},
+    {s:'We were going to watch a film, but we fell asleep.', ok:true, ex:'Doğru.'},
+    {s:'Is it going to rain tomorrow?', ok:true, ex:'Doğru.'},
+    {s:'He is going to married next year.', ok:false, fix:'He is going to get married next year.', ex:'going to + yalın fiil (get married).'}
   ]},
 { id:'s11', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Yeni yıl kararları. going to, am doing ya da was going to?',
@@ -436,7 +457,12 @@ const SECTIONS = [
       ' a gym, but I never did. This time it\'s different: I ', {h:'start',a:['am starting'],ex:'Ayarlanmış (üyelik alındı) → am starting.'},
       ' on Monday. I\'ve already paid for it! My sister ', {h:'come',a:['is coming'],ex:'Ayarlanmış plan → is coming.'},
       ' with me. Oh no, look at the time: it\'s 8:55 and my bus leaves at 9. I ', {h:'miss',a:['am going to miss'],ex:'Şimdiki işaret → am going to miss.'},
-      ' it!'
+      ' it!',
+      ' Luckily I caught the bus. My sister and I ', {h:'try',a:['were going to try'],ex:'Gerçekleşmeyen niyet → were going to try.'},
+      ' yoga last year too, but we never did. This time we ', {h:'not / give up',a:['are not going to give up'],ex:'Karar → aren\'t going to give up.'},
+      '! Now look at the sky: it ', {h:'rain',a:['is going to rain'],ex:'Şimdiki işaret → is going to rain.'},
+      '. ', {h:'I / take',a:['Am I going to take'],ex:'Soru → Am I going to take.'},
+      ' an umbrella? Yes, of course!'
     ]}
   ]},
 { id:'s12', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -447,7 +473,9 @@ const SECTIONS = [
     {p:'Ne yapacaksın?', a:['What are you going to do?'], ex:'What are you going to do?'},
     {p:'Seni arayacaktım ama unuttum.', a:['I was going to call you, but I forgot.','I was going to call you but I forgot.','I was going to phone you, but I forgot.'], ex:'was going to call.'},
     {p:'Geç kalacağız. (trafik berbat)', a:['We\'re going to be late.','We are going to be late.'], ex:'We\'re going to be late.'},
-    {p:'Bu çorbayı bitirmeyeceğim.', a:['I\'m not going to finish this soup.','I am not going to finish this soup.'], ex:'not going to finish.'}
+    {p:'Bu çorbayı bitirmeyeceğim.', a:['I\'m not going to finish this soup.','I am not going to finish this soup.'], ex:'not going to finish.'},
+    {p:'Tatilde nereye gideceksin?', a:['Where are you going to go on holiday?','Where are you going on holiday?','Where are you going to go on vacation?','Where are you going on vacation?'], ex:'Where are you going (to go)…?'},
+    {p:'Dikkat et! Düşeceksin!', a:['Be careful! You\'re going to fall!','Careful! You\'re going to fall!','Be careful! You are going to fall!','Careful! You are going to fall!','Watch out! You\'re going to fall!'], ex:'Şimdiki işaret → You\'re going to fall.'}
   ]}
 ];
 
