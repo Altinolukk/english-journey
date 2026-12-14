@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/ünite-22%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
-  <img src="https://img.shields.io/badge/soru-1200%2B-2346a8?style=flat-square" alt="Soru">
+  <img src="https://img.shields.io/badge/soru-2372-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
   <img src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-a8641a?style=flat-square" alt="Lisans">
@@ -25,7 +25,7 @@
 
 ```
 Ünite 22 / 145   ▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %15
-Soru   1937
+Soru   2372
 ```
 
 ## 🗂️ Üniteler
