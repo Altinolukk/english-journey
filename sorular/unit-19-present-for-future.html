@@ -345,7 +345,10 @@ const SECTIONS = [
     {s:'(Cuma · Ece ile yemek) She ___ dinner with Ece on Friday.', h:'have', a:['is having'], ex:'have dinner → is having.'},
     {s:'(Cumartesi · babaannesi) She ___ her grandmother on Saturday.', h:'visit', a:['is visiting'], ex:'is visiting.'},
     {s:'(Pazar · çalışmıyor) She ___ on Sunday.', h:'not / work', a:['is not working'], ex:'isn\'t working.'},
-    {s:'(Salı · Ali ile buluşma) She ___ Ali on Tuesday.', h:'meet', a:['is meeting'], ex:'is meeting.'}
+    {s:'(Salı · Ali ile buluşma) She ___ Ali on Tuesday.', h:'meet', a:['is meeting'], ex:'is meeting.'},
+    {s:'(Perşembe · sinema) She ___ to the cinema on Thursday.', h:'go', a:['is going'], ex:'is going.'},
+    {s:'(Cuma 09:00 · Ankara\'ya uçuş) She ___ to Ankara on Friday morning.', h:'fly', a:['is flying'], ex:'is flying.'},
+    {s:'(Pazar · ders yok) She ___ any classes on Sunday.', h:'not / have', a:['is not having','does not have'], ex:'isn\'t having (doesn\'t have da olur).'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'Kişisel plan → I\'m doing · tarife → I do.',
@@ -366,7 +369,9 @@ const SECTIONS = [
     {s:'My brother {will get|is getting} married next month.', a:1, ex:'Düğün ayarlanmış → is getting.'},
     {s:'I {\'ll see|\'m seeing} the doctor at 4. I made an appointment.', a:1, ex:'Randevu → \'m seeing.'},
     {s:'“Are you free tomorrow?” “No, I {will work|\'m working}.”', a:1, ex:'Plan → \'m working.'},
-    {s:'We {\'re having|\'ll have} a party on Saturday. Would you like to come?', a:0, ex:'Ayarlanmış parti → \'re having.'}
+    {s:'We {\'re having|\'ll have} a party on Saturday. Would you like to come?', a:0, ex:'Ayarlanmış parti → \'re having.'},
+    {s:'Sorry, I can\'t come on Friday. I {\'ll visit|\'m visiting} my aunt.', a:1, ex:'Ayarlanmış → \'m visiting.'},
+    {s:'{Will you come|Are you coming} to Deniz\'s party tomorrow? Everyone is going.', a:1, ex:'Plan sorusu → Are you coming.'}
   ]},
 { id:'s5', title:'Şimdi Yapmak Üzere', level:2, type:'choice2',
   desc:'go, come, leave gibi fiillerle tam başlamak üzereyken → Present Continuous.',
@@ -374,7 +379,9 @@ const SECTIONS = [
     {s:'I\'m tired. I {go|\'m going} to bed now. Good night!', a:1, ex:'\'m going.'},
     {s:'“Deniz, dinner\'s ready!” “OK, I {come|\'m coming}!”', a:1, ex:'\'m coming.'},
     {s:'Bye, everyone. I {leave|\'m leaving} now.', a:1, ex:'\'m leaving.'},
-    {s:'“Are you ready?” “Yes, I {\'m coming|come}.”', a:0, ex:'\'m coming.'}
+    {s:'“Are you ready?” “Yes, I {\'m coming|come}.”', a:0, ex:'\'m coming.'},
+    {s:'Wait for me! I {come|\'m coming} with you.', a:1, ex:'\'m coming.'},
+    {s:'It\'s late. We {\'re going|go} home now. Thanks for dinner!', a:0, ex:'\'re going.'}
   ]},
 { id:'s6', title:'Boşluk Doldurma', level:2, type:'fill',
   desc:'Present Continuous mu, Present Simple mı? Fiili doğru hâliyle yaz.',
@@ -386,7 +393,9 @@ const SECTIONS = [
     {s:'The shop ___ at 10 on Sundays.', h:'open', a:['opens'], ex:'Program → opens.'},
     {s:'___ anything tomorrow evening?', h:'you / do', a:['Are you doing'], ex:'Plan sorusu → Are you doing.'},
     {s:'My parents ___ tomorrow, so I need to clean the house.', h:'come', a:['are coming'], ex:'Plan → are coming.'},
-    {s:'Term ___ on 9 September.', h:'start', a:['starts'], ex:'Okul takvimi → starts.'}
+    {s:'Term ___ on 9 September.', h:'start', a:['starts'], ex:'Okul takvimi → starts.'},
+    {s:'The concert ___ at 9 and finishes at 11.', h:'begin', a:['begins'], ex:'Program → begins.'},
+    {s:'I can\'t meet you tomorrow. I ___ late.', h:'work', a:['am working'], ex:'Plan → \'m working.'}
   ]},
 { id:'s7', title:'Soru Kur', level:2, type:'write',
   desc:'Verilen kelimelerle gelecek hakkında soru kur.',
@@ -395,7 +404,8 @@ const SECTIONS = [
     {p:'<b>what time / the train / arrive? (tarife)</b>', a:['What time does the train arrive?'], ex:'Tarife → Present Simple.'},
     {p:'<b>where / you / go / on holiday? (plan)</b>', a:['Where are you going on holiday?'], ex:'Plan → Present Continuous.'},
     {p:'<b>when / the concert / start? (program)</b>', a:['When does the concert start?'], ex:'Program → Present Simple.'},
-    {p:'<b>who / you / meet / tonight? (plan)</b>', a:['Who are you meeting tonight?'], ex:'Plan → Present Continuous.'}
+    {p:'<b>who / you / meet / tonight? (plan)</b>', a:['Who are you meeting tonight?'], ex:'Plan → Present Continuous.'},
+    {p:'<b>what time / your flight / leave? (tarife)</b>', a:['What time does your flight leave?'], ex:'Tarife → Present Simple.'}
   ]},
 { id:'s8', title:'Eşleştirme', level:2, type:'match',
   desc:'Soruyu cevabıyla eşleştir.',
@@ -416,7 +426,8 @@ const SECTIONS = [
     {tiles:['The','train','leaves','at 9:40.'], a:['The train leaves at 9:40.'], tr:'Tren 9:40\'ta kalkıyor.', ex:'Tarife.'},
     {tiles:['What','are','you','doing','tonight?'], a:['What are you doing tonight?'], tr:'Bu akşam ne yapıyorsun?', ex:'Plan sorusu.'},
     {tiles:['What time','does','the','match','start?'], a:['What time does the match start?'], tr:'Maç saat kaçta başlıyor?', ex:'Program sorusu.'},
-    {tiles:['I\'m','going','to bed','now.'], a:['I\'m going to bed now.'], tr:'Şimdi yatıyorum.', ex:'Şimdi yapmak üzere.'}
+    {tiles:['I\'m','going','to bed','now.'], a:['I\'m going to bed now.'], tr:'Şimdi yatıyorum.', ex:'Şimdi yapmak üzere.'},
+    {tiles:['We\'re','having','a party','on Saturday.'], a:['We\'re having a party on Saturday.'], tr:'Cumartesi parti veriyoruz.', ex:'Plan.'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -427,7 +438,9 @@ const SECTIONS = [
     {t:['My sister','will get','married','in June.'], w:1, fix:'My sister <b>is getting</b> married in June.', ex:'Ayarlanmış → is getting.'},
     {t:['What time','do you meet','Ali','tomorrow?'], w:1, fix:'What time <b>are you meeting</b> Ali tomorrow?', ex:'Kişisel buluşma → are you meeting.'},
     {t:['“Dinner\'s ready!”','“OK,','I come!”'], w:2, fix:'“OK, <b>I\'m coming</b>!”', ex:'I\'m coming.'},
-    {t:['What time','is the film','starting','every evening?'], w:1, fix:'What time <b>does the film start</b> every evening?', ex:'Program → Present Simple.'}
+    {t:['What time','is the film','starting','every evening?'], w:1, fix:'What time <b>does the film start</b> every evening?', ex:'Program → Present Simple.'},
+    {t:['My flight','is leaving','at 7:15','according to the timetable.'], w:1, fix:'My flight <b>leaves</b> at 7:15 according to the timetable.', ex:'Tarife → Present Simple.'},
+    {t:['I','see','the dentist','tomorrow at 10.'], w:1, fix:'I <b>\'m seeing</b> the dentist tomorrow at 10.', ex:'Randevu → Present Continuous.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle doğru ve doğal mı?',
@@ -439,7 +452,9 @@ const SECTIONS = [
     {s:'I\'m leaving now. See you tomorrow!', ok:true, ex:'Doğru. Şimdi yapmak üzere.'},
     {s:'My cousin will arrive tomorrow. I\'m picking her up at the airport.', ok:false, fix:'My cousin is arriving tomorrow. I\'m picking her up at the airport.', ex:'Plan → is arriving.'},
     {s:'What time does the concert finish?', ok:true, ex:'Doğru. Program.'},
-    {s:'Hurry up! The bus is leaving at 8 every morning.', ok:false, fix:'Hurry up! The bus leaves at 8 every morning.', ex:'Tarife → leaves.'}
+    {s:'Hurry up! The bus is leaving at 8 every morning.', ok:false, fix:'Hurry up! The bus leaves at 8 every morning.', ex:'Tarife → leaves.'},
+    {s:'I\'m flying to London tomorrow. The plane leaves at 6.', ok:true, ex:'Doğru. Plan + tarife.'},
+    {s:'I will play tennis with Mert this afternoon. We booked the court yesterday.', ok:false, fix:'I\'m playing tennis with Mert this afternoon.', ex:'Ayarlanmış → Present Continuous.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Bir mesaj: hafta sonu planları. Doldur ve kontrol et.',
@@ -452,7 +467,11 @@ const SECTIONS = [
       ' on Saturday afternoon? If not, let\'s meet. On Saturday evening I ', {h:'have',a:['am having'],ex:'Plan → am having.'},
       ' dinner with my aunt, but on Sunday I\'m free. The museum ', {h:'open',a:['opens'],ex:'Program → opens.'},
       ' at 10 on Sundays, so we can go together. My train back ', {h:'leave',a:['leaves'],ex:'Tarife → leaves.'},
-      ' at 6 pm. See you soon!'
+      ' at 6 pm. See you soon!',
+      ' P.S. What ', {h:'you / do',a:['are you doing'],ex:'Plan sorusu → are you doing.'},
+      ' on Saturday evening? My aunt says the concert in Kızılay ', {h:'start',a:['starts'],ex:'Program → starts.'},
+      ' at 9. Maybe we can go after dinner. Oh, someone\'s calling me. I ', {h:'come',a:['am coming'],ex:'Şimdi yapmak üzere → am coming.'},
+      '! Bye!'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -463,7 +482,9 @@ const SECTIONS = [
     {p:'Cuma Ece\'yle buluşuyorum.', a:['I\'m meeting Ece on Friday.','I am meeting Ece on Friday.'], ex:'Plan → \'m meeting.'},
     {p:'Film saat kaçta başlıyor?', a:['What time does the film start?','What time does the movie start?','When does the film start?','When does the movie start?'], ex:'Program → does … start.'},
     {p:'Ağabeyim gelecek ay evleniyor.', a:['My brother is getting married next month.','My brother\'s getting married next month.'], ex:'Plan → is getting married.'},
-    {p:'Yarın çalışmıyorum.', a:['I\'m not working tomorrow.','I am not working tomorrow.'], ex:'Plan → \'m not working.'}
+    {p:'Yarın çalışmıyorum.', a:['I\'m not working tomorrow.','I am not working tomorrow.'], ex:'Plan → \'m not working.'},
+    {p:'Yarın kuzenim geliyor. Onu havalimanından alıyorum.', a:['My cousin is coming tomorrow. I\'m picking him up from the airport.','My cousin is coming tomorrow. I\'m picking her up from the airport.','My cousin is arriving tomorrow. I\'m picking her up from the airport.','My cousin is arriving tomorrow. I\'m picking him up from the airport.','My cousin is coming tomorrow. I\'m picking her up at the airport.','My cousin is coming tomorrow. I\'m picking him up at the airport.'], ex:'Plan → is coming, \'m picking up.'},
+    {p:'Tamam, geliyorum!', a:['OK, I\'m coming!','Okay, I\'m coming!','OK, I am coming!'], ex:'Şimdi yapmak üzere → I\'m coming.'}
   ]}
 ];
 
