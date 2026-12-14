@@ -333,7 +333,9 @@ const SECTIONS = [
     {q:'You\'ll love this film.', o:['Karar / plan','Tahmin'], a:1, ex:'Tahmin → will.'},
     {q:'We\'re going to paint the kitchen this weekend.', o:['Karar / plan','Tahmin'], a:0, ex:'Niyet → going to.'},
     {q:'I don\'t think it\'ll be very cold tomorrow.', o:['Karar / plan','Tahmin'], a:1, ex:'Hava tahmini → will.'},
-    {q:'Are you going to watch the match tonight?', o:['Karar / plan','Tahmin'], a:0, ex:'Plan sorusu → going to.'}
+    {q:'Are you going to watch the match tonight?', o:['Karar / plan','Tahmin'], a:0, ex:'Plan sorusu → going to.'},
+    {q:'Don\'t worry. Everything will be fine.', o:['Karar / plan','Tahmin'], a:1, ex:'Tahmin → will.'},
+    {q:'Mert is flying to Berlin on Monday.', o:['Karar / plan','Tahmin'], a:0, ex:'Ayarlanmış plan → Present Continuous.'}
   ]},
 { id:'s2', title:'will / won\'t ile Tahmin', level:1, type:'fill',
   desc:'Parantezdeki fiili will ya da won\'t ile yaz.',
@@ -344,7 +346,10 @@ const SECTIONS = [
     {s:'Where ___ this time next year?', h:'you / be', a:['will you be'], ex:'will you be.'},
     {s:'Elif looks completely different now. You ___ her.', h:'not / recognise', a:['will not recognise','will not recognize'], ex:'won\'t recognise.'},
     {s:'When ___ your exam results?', h:'you / get', a:['will you get'], ex:'will you get.'},
-    {s:'Take an umbrella. It ___ later.', h:'probably / rain', a:['will probably rain'], ex:'will probably rain.'}
+    {s:'Take an umbrella. It ___ later.', h:'probably / rain', a:['will probably rain'], ex:'will probably rain.'},
+    {s:'I\'m sure Deniz ___ the job. She\'s perfect for it.', h:'get', a:['will get'], ex:'\'ll get.'},
+    {s:'Don\'t worry about the exam. It ___ very difficult.', h:'not / be', a:['will not be'], ex:'won\'t be.'},
+    {s:'Do you think people ___ on Mars one day?', h:'live', a:['will live'], ex:'will live.'}
   ]},
 { id:'s3', title:'probably Nereye?', level:1, type:'choice2',
   desc:'Olumluda will\'den sonra, olumsuzda won\'t\'tan önce.',
@@ -352,7 +357,9 @@ const SECTIONS = [
     {s:'I {\'ll probably|probably will} be home late tonight.', a:0, ex:'will + probably.'},
     {s:'She {won\'t probably|probably won\'t} come to the party.', a:1, ex:'probably + won\'t.'},
     {s:'It {\'ll probably|probably\'ll} be sunny tomorrow.', a:0, ex:'\'ll probably.'},
-    {s:'They {probably won\'t|won\'t probably} notice.', a:0, ex:'probably won\'t.'}
+    {s:'They {probably won\'t|won\'t probably} notice.', a:0, ex:'probably won\'t.'},
+    {s:'We {\'ll probably|probably will} go to Antalya in July.', a:0, ex:'\'ll probably.'},
+    {s:'He {probably won\'t|won\'t probably} remember my name.', a:0, ex:'probably won\'t.'}
   ]},
 { id:'s4', title:'Hangisi Doğru?', level:2, type:'choice2',
   desc:'Tahmin → will · plan → going to / am doing · I hope → genelde Present Simple.',
@@ -362,7 +369,9 @@ const SECTIONS = [
     {s:'Do you think your mum {likes|will like} the present?', a:1, ex:'Tahmin sorusu → will like.'},
     {s:'I {think it won\'t|don\'t think it will} be very difficult.', a:1, ex:'Olumsuzluk think\'e gelir.'},
     {s:'I wonder what {will happen|is happening} next year.', a:0, ex:'I wonder + will.'},
-    {s:'{Will you watch|Are you going to watch} anything on TV tonight?', a:1, ex:'Plan sorusu → going to.'}
+    {s:'{Will you watch|Are you going to watch} anything on TV tonight?', a:1, ex:'Plan sorusu → going to.'},
+    {s:'I wonder who {will win|wins} the match tonight.', a:0, ex:'I wonder + will.'},
+    {s:'I {don\'t think|think not} Kaan will come.', a:0, ex:'don\'t think.'}
   ]},
 { id:'s5', title:'I hope + Present Simple', level:2, type:'fill',
   desc:'I hope\'tan sonra gelecek için Present Simple kullan.',
@@ -371,14 +380,18 @@ const SECTIONS = [
     {s:'I hope you ___ a great time in Rome.', h:'have', a:['have'], ex:'have.'},
     {s:'I hope it ___ tomorrow.', h:'not / rain', a:['does not rain'], ex:'doesn\'t rain.'},
     {s:'I hope the bus ___ late.', h:'not / be', a:['is not'], ex:'isn\'t.'},
-    {s:'I hope your brother ___ better soon.', h:'feel', a:['feels'], ex:'feels.'}
+    {s:'I hope your brother ___ better soon.', h:'feel', a:['feels'], ex:'feels.'},
+    {s:'I hope you ___ a good journey.', h:'have', a:['have'], ex:'have.'},
+    {s:'I hope my team ___ the match on Sunday.', h:'win', a:['wins'], ex:'wins.'},
+    {s:'I hope the exam ___ too difficult.', h:'not / be', a:['is not'], ex:'isn\'t.'}
   ]},
 { id:'s6', title:'Şimdiye Dair Tahmin', level:2, type:'mcq',
   desc:'will burada geleceği değil, şu anı tahmin ediyor. Türkçe anlamı hangisi?',
   items:[
     {q:'Don\'t call Ali now. He\'ll be busy.', o:['Ali\'yi şimdi arama, meşguldür.','Ali\'yi şimdi arama, yarın meşgul olacak.'], a:0, ex:'Şu anki tahmin: “meşguldür”.'},
     {q:'“There\'s someone at the door.” “That\'ll be the delivery.”', o:['O kargocu olacak (yarın).','O kargocudur.'], a:1, ex:'Şu anki tahmin: “kargocudur”.'},
-    {q:'It\'s 9 pm in Tokyo now. Ken\'ll be at home.', o:['Ken şu an evdedir.','Ken yarın evde olacak.'], a:0, ex:'Şu anki tahmin.'}
+    {q:'It\'s 9 pm in Tokyo now. Ken\'ll be at home.', o:['Ken şu an evdedir.','Ken yarın evde olacak.'], a:0, ex:'Şu anki tahmin.'},
+    {q:'“Whose phone is ringing?” “That\'ll be mine.”', o:['O benimkidir.','O yarın benim olacak.'], a:0, ex:'Şu anki tahmin.'}
   ]},
 { id:'s7', title:'shall mı, will mi?', level:2, type:'choice2',
   desc:'shall sadece I / we ile kullanılır.',
@@ -386,7 +399,9 @@ const SECTIONS = [
     {s:'I {shall|shan\'t} be late this evening, so start dinner without me.', a:0, ex:'Geç kalacağım → shall.'},
     {s:'She {shall|will} be angry when she finds out.', a:1, ex:'she ile shall kullanılmaz → will.'},
     {s:'I {shan\'t|shalln\'t} be here tomorrow.', a:0, ex:'shall not → shan\'t.'},
-    {s:'They {shall|will} arrive at 6.', a:1, ex:'they ile → will.'}
+    {s:'They {shall|will} arrive at 6.', a:1, ex:'they ile → will.'},
+    {s:'We {shall|shan\'t} be home tomorrow, so don\'t come then. We\'re visiting my aunt.', a:1, ex:'Evde olmayacağız → shan\'t.'},
+    {s:'He {shall|will} probably call you later.', a:1, ex:'he → will.'}
   ]},
 { id:'s8', title:'Eşleştirme', level:2, type:'match',
   desc:'Durumu tahminle eşleştir.',
@@ -407,7 +422,8 @@ const SECTIONS = [
     {tiles:['I\'ll','probably','be','late.'], a:['I\'ll probably be late.'], tr:'Muhtemelen geç kalacağım.', ex:'will + probably.'},
     {tiles:['I','don\'t','think','it\'ll','rain.'], a:['I don\'t think it\'ll rain.'], tr:'Yağmur yağacağını sanmıyorum.', ex:'don\'t think.'},
     {tiles:['I','hope','it','doesn\'t','rain.'], a:['I hope it doesn\'t rain.'], tr:'Umarım yağmur yağmaz.', ex:'hope + present.'},
-    {tiles:['I','wonder','what','will','happen.'], a:['I wonder what will happen.'], tr:'Ne olacağını merak ediyorum.', ex:'I wonder.'}
+    {tiles:['I','wonder','what','will','happen.'], a:['I wonder what will happen.'], tr:'Ne olacağını merak ediyorum.', ex:'I wonder.'},
+    {tiles:['She','probably','won\'t','come.'], a:['She probably won\'t come.'], tr:'Muhtemelen gelmeyecek.', ex:'probably + won\'t.'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -418,7 +434,9 @@ const SECTIONS = [
     {t:['She','will to pass','the exam.'], w:1, fix:'She <b>will pass</b> the exam.', ex:'will + yalın fiil.'},
     {t:['Selin','will work','next week.','She told me.'], w:1, fix:'Selin <b>is working</b> next week.', ex:'Plan → am doing.'},
     {t:['They','shall','be angry.'], w:1, fix:'They <b>will</b> be angry.', ex:'shall sadece I / we ile.'},
-    {t:['I\'m sure','you pass','the exam.'], w:1, fix:'I\'m sure <b>you\'ll pass</b> the exam.', ex:'Gelecek tahmini → will.'}
+    {t:['I\'m sure','you pass','the exam.'], w:1, fix:'I\'m sure <b>you\'ll pass</b> the exam.', ex:'Gelecek tahmini → will.'},
+    {t:['I hope','it won\'t','rains','tomorrow.'], w:2, fix:'I hope it <b>won\'t rain</b> / it <b>doesn\'t rain</b> tomorrow.', ex:'won\'t + yalın fiil.'},
+    {t:['Do you think','she','passes','the exam next week?'], w:2, fix:'Do you think she <b>will pass</b> the exam next week?', ex:'Gelecek tahmini → will.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle doğru ve doğal mı?',
@@ -429,7 +447,10 @@ const SECTIONS = [
     {s:'I shan\'t be at work tomorrow.', ok:true, ex:'Doğru. shan\'t = shall not.'},
     {s:'I\'ll probably see you at the weekend.', ok:true, ex:'Doğru.'},
     {s:'Will you go to the cinema tonight? I saw you buy tickets.', ok:false, fix:'Are you going to the cinema tonight?', ex:'Bilet alınmış → plan → am doing.'},
-    {s:'“Someone\'s at the door.” “That\'ll be my sister.”', ok:true, ex:'Doğru. Şimdiye dair tahmin.'}
+    {s:'“Someone\'s at the door.” “That\'ll be my sister.”', ok:true, ex:'Doğru. Şimdiye dair tahmin.'},
+    {s:'I wonder what the weather will be like tomorrow.', ok:true, ex:'Doğru.'},
+    {s:'I\'m sure you will to enjoy the film.', ok:false, fix:'I\'m sure you will enjoy the film.', ex:'will + yalın fiil.'},
+    {s:'Don\'t phone Ece now. She\'ll be asleep.', ok:true, ex:'Doğru. Şimdiye dair tahmin.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Mezuniyetten sonra: tahminler ve planlar.',
@@ -443,7 +464,10 @@ const SECTIONS = [
       ' living by the sea. I ', {h:'probably / miss',a:['will probably miss'],ex:'will probably miss.'},
       ' my family, but I ', {h:'not / be',a:['will not be'],ex:'won\'t be.'},
       ' far away. Right now my sister is at work, so I can\'t call her. She ', {h:'be',a:['will be'],ex:'Şimdiye dair tahmin → \'ll be.'},
-      ' busy.'
+      ' busy.',
+      ' Tomorrow I have a job interview. Do you think I ', {h:'get',a:['will get'],ex:'Tahmin sorusu → will get.'},
+      ' the job? I hope it ', {h:'go',a:['goes'],ex:'I hope + present → goes.'},
+      ' well!'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -454,7 +478,9 @@ const SECTIONS = [
     {p:'Yarın soğuk olacağını sanmıyorum.', a:['I don\'t think it\'ll be cold tomorrow.','I don\'t think it will be cold tomorrow.'], ex:'don\'t think + will.'},
     {p:'Umarım yarın yağmur yağmaz.', a:['I hope it doesn\'t rain tomorrow.','I hope it won\'t rain tomorrow.','I hope it does not rain tomorrow.'], ex:'I hope it doesn\'t rain.'},
     {p:'Ali\'yi şimdi arama. Meşguldür.', a:['Don\'t call Ali now. He\'ll be busy.','Don\'t phone Ali now. He\'ll be busy.','Don\'t call Ali now. He will be busy.'], ex:'He\'ll be busy.'},
-    {p:'Bu filmi seveceksin.', a:['You\'ll love this film.','You will love this film.','You\'ll love this movie.','You\'ll like this film.','You will like this film.'], ex:'You\'ll love.'}
+    {p:'Bu filmi seveceksin.', a:['You\'ll love this film.','You will love this film.','You\'ll love this movie.','You\'ll like this film.','You will like this film.'], ex:'You\'ll love.'},
+    {p:'Sence yarın kar yağacak mı?', a:['Do you think it will snow tomorrow?','Do you think it\'ll snow tomorrow?'], ex:'Do you think … will…?'},
+    {p:'Ne olacağını merak ediyorum.', a:['I wonder what will happen.','I wonder what\'s going to happen.','I wonder what is going to happen.'], ex:'I wonder what will happen.'}
   ]}
 ];
 
