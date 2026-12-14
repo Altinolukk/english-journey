@@ -440,7 +440,7 @@ const SECTIONS = [
     {t:['“Dinner\'s ready!”','“OK,','I come!”'], w:2, fix:'“OK, <b>I\'m coming</b>!”', ex:'I\'m coming.'},
     {t:['What time','is the film','starting','every evening?'], w:1, fix:'What time <b>does the film start</b> every evening?', ex:'Program → Present Simple.'},
     {t:['My flight','is leaving','at 7:15','according to the timetable.'], w:1, fix:'My flight <b>leaves</b> at 7:15 according to the timetable.', ex:'Tarife → Present Simple.'},
-    {t:['I','see','the dentist','tomorrow at 10.'], w:1, fix:'I <b>\'m seeing</b> the dentist tomorrow at 10.', ex:'Randevu → Present Continuous.'}
+    {t:['I','see','the dentist','tomorrow at 10.'], w:1, fix:'<b>I\'m seeing</b> the dentist tomorrow at 10.', ex:'Randevu → Present Continuous.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle doğru ve doğal mı?',
@@ -502,23 +502,38 @@ const LVL={1:['lvl1','Kolay'],2:['lvl2','Orta'],3:['lvl3','Zor']};
 const state={}; // secId -> {max, got, answered, total}
 let qCounter=0;
 
+const V3=new Set(["beaten", "been", "begun", "bent", "bitten", "bought", "broken", "brought", "built", "burnt", "caught", "chosen", "dealt", "done", "drawn", "dreamt", "driven", "drunk", "dug", "eaten", "fallen", "fed", "felt", "fled", "flown", "forgiven", "forgotten", "fought", "found", "frozen", "given", "gone", "got", "gotten", "grown", "had", "heard", "held", "hidden", "hung", "kept", "known", "laid", "lain", "learned", "learnt", "led", "left", "lent", "lit", "lost", "made", "meant", "met", "paid", "ridden", "risen", "rung", "said", "sat", "seen", "sent", "shaken", "shot", "showed", "shown", "slept", "sold", "spelt", "spent", "spoilt", "spoken", "stolen", "stood", "struck", "stuck", "sung", "sunk", "sworn", "swum", "taken", "taught", "thought", "thrown", "told", "torn", "understood", "woken", "won", "worn", "written"]);
+const ADJ_ED=new Set(['tired','bored','interested','worried','excited','surprised','scared','frightened','pleased','crowded','married','used','supposed','born','called','named','located','annoyed','amazed','confused','disappointed','embarrassed','shocked','relaxed','satisfied','allowed','closed','qualified','retired','engaged','dressed','prepared','involved','finished']);
+const ADV=new Set(['just','already','never','ever','always','not','still','really','also','recently','probably','often','only','almost','nearly','definitely','certainly','usually','sometimes','even']);
+const isV3=w=>V3.has(w)||(/ed$/.test(w)&&w.length>3);
+/* 's ve 'd: sonraki (zarf olmayan) kelimeye göre TEK anlam */
+function expandSD(s){
+  const t=s.split(' ');
+  for(let i=0;i<t.length;i++){
+    const m=/^(.*\w)'(s|d)([^\w']*)$/.exec(t[i]);if(!m)continue;
+    let k=i+1;while(k<t.length&&ADV.has(t[k].replace(/[^\w]/g,'')))k++;
+    const nx=k<t.length?t[k].replace(/[^\w]/g,''):'';
+    let rep;
+    if(m[2]==='s'){
+      if(m[1]==='let'){t[i]='let us'+m[3];continue;}
+      rep=(nx==='been'||nx==='got'||(isV3(nx)&&!ADJ_ED.has(nx)))?'has':'is';
+    }else{
+      rep=(nx==='been'||nx==='better'||isV3(nx))?'had':'would';
+    }
+    t[i]=m[1]+' '+rep+m[3];
+  }
+  return t.join(' ');
+}
 function norm(s){
-  s=(s||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/é/g,'e');
+  s=(s||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/é/g,'e').replace(/\s+/g,' ').trim();
   s=s.replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not')
      .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will');
-  s=s.replace(/[.,!?;:"—–-]/g,' ').replace(/\s+/g,' ').trim();
+  s=expandSD(s);
+  s=s.replace(/[.,!?;:"“”—–-]/g,' ').replace(/\s+/g,' ').trim();
   return s;
 }
-/* 's = is / has (ya da iyelik), 'd = had / would: tüm olası açılımlar */
-function variants(v){
-  const base=norm(v);const parts=base.split(/('s|'d)\b/);let out=[''];
-  for(let k=0;k<parts.length;k++){const p=parts[k];
-    const opts=p==="'s"?["'s",' is',' has']:p==="'d"?["'d",' had',' would']:[p];
-    const nx=[];for(const o of out)for(const q of opts){nx.push(o+q);if(nx.length>256)break;}out=nx;}
-  return new Set(out.map(x=>x.replace(/\s+/g,' ').trim()));
-}
 const strictNorm=x=>(x||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"]/g,' ').replace(/\s+/g,' ').trim();
-const match=(v,arr,strict)=>{if(strict)return arr.some(a=>strictNorm(a)===strictNorm(v));const u=variants(v);return arr.some(a=>{for(const x of variants(a))if(u.has(x))return true;return false;});};
+const match=(v,arr,strict)=>{if(strict)return arr.some(a=>strictNorm(a)===strictNorm(v));const u=norm(v);return arr.some(a=>norm(a)===u);};
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
