@@ -348,7 +348,9 @@ const SECTIONS = [
     {q:'We found that someone had broken into the car.', o:['Biri arabaya girdi','Biz fark ettik'], a:0, ex:'had broken → daha önce.'},
     {q:'When the teacher came in, the students had stopped talking.', o:['Öğretmen girdi','Öğrenciler sustu'], a:1, ex:'had stopped → daha önce.'},
     {q:'When the teacher came in, the students stopped talking.', o:['Öğretmen girdi','Öğrenciler sustu'], a:0, ex:'Past Simple + Past Simple → sırayla: önce öğretmen girdi.'},
-    {q:'I couldn\'t pay because I had lost my wallet.', o:['Cüzdanı kaybettim','Ödeyemedim'], a:0, ex:'had lost → daha önce.'}
+    {q:'I couldn\'t pay because I had lost my wallet.', o:['Cüzdanı kaybettim','Ödeyemedim'], a:0, ex:'had lost → daha önce.'},
+    {q:'By the time the doctor arrived, the patient had died.', o:['Doktor geldi','Hasta öldü'], a:1, ex:'had died → daha önce.'},
+    {q:'Ece had already eaten when we invited her to dinner.', o:['Ece yemek yedi','Biz onu davet ettik'], a:0, ex:'had eaten → daha önce.'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'had + V3 mü, başka bir şey mi?',
@@ -360,7 +362,9 @@ const SECTIONS = [
     {s:'{Had|Have} you met him before the party?', a:0, ex:'Partiden önce (geçmiş) → Had.'},
     {s:'The garden was a mess. Nobody {has|had} cut the grass for months.', a:1, ex:'was → geçmiş → had.'},
     {s:'The garden is a mess. Nobody {has|had} cut the grass for months.', a:0, ex:'is → şimdi → has (Present Perfect).'},
-    {s:'Yesterday I {went|had gone} to the dentist.', a:0, ex:'Daha sonraki bir geçmiş an yok → went.'}
+    {s:'Yesterday I {went|had gone} to the dentist.', a:0, ex:'Daha sonraki bir geçmiş an yok → went.'},
+    {s:'By the time I got home, my parents {had gone|have gone} to bed.', a:0, ex:'Geçmişteki bir ana kadar → had gone.'},
+    {s:'{Had|Did} you ever been to Ankara before you moved there?', a:0, ex:'been (V3) → Had you ever been.'}
   ]},
 { id:'s4', title:'Boşluk Doldurma', level:2, type:'fill',
   desc:'Parantezdeki fiili Past Perfect ile yaz (had + V3).',
@@ -396,7 +400,9 @@ const SECTIONS = [
     {s:'We aren\'t hungry. We {\'ve|\'d} just had lunch.', a:0, ex:'aren\'t → \'ve.'},
     {s:'We weren\'t hungry. We {\'ve|\'d} just had lunch.', a:1, ex:'weren\'t → \'d.'},
     {s:'The house is dirty. They {haven\'t|hadn\'t} cleaned it for weeks.', a:0, ex:'is → haven\'t.'},
-    {s:'The house was dirty. They {haven\'t|hadn\'t} cleaned it for weeks.', a:1, ex:'was → hadn\'t.'}
+    {s:'The house was dirty. They {haven\'t|hadn\'t} cleaned it for weeks.', a:1, ex:'was → hadn\'t.'},
+    {s:'Mert looks tired. He {\'s|\'d} just run ten kilometres.', a:0, ex:'looks → şimdi → \'s (has) run.'},
+    {s:'Mert looked tired. He {\'s|\'d} just run ten kilometres.', a:1, ex:'looked → geçmiş → \'d (had) run.'}
   ]},
 { id:'s7', title:'İki Cümleyi Birleştir', level:2, type:'write',
   desc:'Önce olanı Past Perfect ile yaz. Örnek: <i>I arrived. The bus left before that.</i> → When I arrived, the bus had left.',
@@ -404,7 +410,10 @@ const SECTIONS = [
     {p:'<b>We got to the cinema. The film started before that.</b><br>When we got to the cinema, …', a:['When we got to the cinema, the film had started.','When we got to the cinema, the film had already started.','When we got to the cinema the film had started.','When we got to the cinema the film had already started.'], ex:'the film had (already) started.'},
     {p:'<b>I went to her house. She went out before that.</b><br>When I went to her house, …', a:['When I went to her house, she had gone out.','When I went to her house, she had already gone out.','When I went to her house she had gone out.','When I went to her house she had already gone out.'], ex:'she had (already) gone out.'},
     {p:'<b>The police arrived. The thief escaped before that.</b><br>When the police arrived, …', a:['When the police arrived, the thief had escaped.','When the police arrived, the thief had already escaped.','When the police arrived the thief had escaped.','When the police arrived the thief had already escaped.'], ex:'the thief had (already) escaped.'},
-    {p:'<b>I got home. My brother ate all the cake before that.</b><br>When I got home, …', a:['When I got home, my brother had eaten all the cake.','When I got home my brother had eaten all the cake.','When I got home, my brother had already eaten all the cake.','When I got home my brother had already eaten all the cake.'], ex:'my brother had eaten all the cake.'}
+    {p:'<b>I got home. My brother ate all the cake before that.</b><br>When I got home, …', a:['When I got home, my brother had eaten all the cake.','When I got home my brother had eaten all the cake.','When I got home, my brother had already eaten all the cake.','When I got home my brother had already eaten all the cake.'], ex:'my brother had eaten all the cake.'},
+    {p:'<b>I turned on the TV. The match finished before that.</b><br>When I turned on the TV, …', a:['When I turned on the TV, the match had finished.','When I turned on the TV, the match had already finished.','When I turned on the TV the match had finished.','When I turned on the TV the match had already finished.'], ex:'the match had (already) finished.'},
+    {p:'<b>Selin called me. I went to bed before that.</b><br>When Selin called me, …', a:['When Selin called me, I had gone to bed.','When Selin called me, I had already gone to bed.','When Selin called me I had gone to bed.','When Selin called me I had already gone to bed.'], ex:'I had (already) gone to bed.'},
+    {p:'<b>We arrived at the party. Most guests left before that.</b><br>When we arrived at the party, …', a:['When we arrived at the party, most guests had left.','When we arrived at the party, most guests had already left.','When we arrived at the party, most of the guests had left.','When we arrived at the party most guests had left.'], ex:'most guests had (already) left.'}
   ]},
 { id:'s8', title:'Eşleştirme', level:2, type:'match',
   desc:'Cümlenin iki yarısını eşleştir.',
@@ -425,7 +434,8 @@ const SECTIONS = [
     {tiles:['She','had','never','seen','snow','before.'], a:['She had never seen snow before.'], tr:'Daha önce hiç kar görmemişti.', ex:'had never seen.'},
     {tiles:['Had','you','met','him','before?'], a:['Had you met him before?'], tr:'Onunla daha önce tanışmış mıydın?', ex:'Soru: Had + özne + V3.'},
     {tiles:['We','weren\'t','hungry.','We\'d','just','eaten.'], a:['We weren\'t hungry. We\'d just eaten.'], tr:'Aç değildik. Az önce yemiştik.', ex:'We\'d = We had.'},
-    {tiles:['The','shop','had','closed','by the time','we','got','there.'], a:['The shop had closed by the time we got there.'], tr:'Biz oraya vardığımızda dükkân kapanmıştı.', ex:'by the time → had closed.'}
+    {tiles:['The','shop','had','closed','by the time','we','got','there.'], a:['The shop had closed by the time we got there.'], tr:'Biz oraya vardığımızda dükkân kapanmıştı.', ex:'by the time → had closed.'},
+    {tiles:['I','couldn\'t','pay','because','I\'d','lost','my wallet.'], a:['I couldn\'t pay because I\'d lost my wallet.'], tr:'Ödeyemedim çünkü cüzdanımı kaybetmiştim.', ex:'Sebep daha önce → I\'d lost.'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -437,7 +447,8 @@ const SECTIONS = [
     {t:['Who is that man?','I\'d met','him before.'], w:1, fix:'Who is that man? <b>I\'ve met</b> him before.', ex:'is → şimdi → Present Perfect.'},
     {t:['We','weren\'t hungry.','We\'ve','just eaten.'], w:2, fix:'We weren\'t hungry. <b>We\'d</b> just eaten.', ex:'weren\'t → Past Perfect.'},
     {t:['Have','you','finished','before he called?'], w:0, fix:'<b>Had</b> you finished before he called?', ex:'Geçmişteki bir andan önce → Had.'},
-    {t:['She','hadn\'t','eat','anything all day.'], w:2, fix:'She hadn\'t <b>eaten</b> anything all day.', ex:'had + V3 → eaten.'}
+    {t:['She','hadn\'t','eat','anything all day.'], w:2, fix:'She hadn\'t <b>eaten</b> anything all day.', ex:'had + V3 → eaten.'},
+    {t:['By the time','we arrived,','the film','has started.'], w:3, fix:'By the time we arrived, the film <b>had started</b>.', ex:'Geçmişteki ana göre → had started.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle dilbilgisi açısından doğru mu?',
@@ -449,7 +460,9 @@ const SECTIONS = [
     {s:'He had took the wrong bus.', ok:false, fix:'He had taken the wrong bus.', ex:'take → took → taken.'},
     {s:'I woke up, made breakfast and went to school.', ok:true, ex:'Doğru. Sırayla anlatım → Past Simple.'},
     {s:'Last summer I had visited my grandparents.', ok:false, fix:'Last summer I visited my grandparents.', ex:'Daha sonraki bir geçmiş an yok → visited.'},
-    {s:'When I saw Deniz, I didn\'t recognise her. She had changed a lot.', ok:true, ex:'Doğru.'}
+    {s:'When I saw Deniz, I didn\'t recognise her. She had changed a lot.', ok:true, ex:'Doğru.'},
+    {s:'Before I moved to İzmir, I had never seen the sea.', ok:true, ex:'Doğru.'},
+    {s:'I had finished my homework, so I had gone out with my friends.', ok:false, fix:'I had finished my homework, so I went out with my friends.', ex:'Sonra olan olay → Past Simple (went).'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Kötü bir sabah. Past Simple mı, Past Perfect mi? Doldur ve kontrol et.',
@@ -463,7 +476,10 @@ const SECTIONS = [
       ' the first meeting. At lunch I ', {h:'eat',a:['ate'],ex:'Sırayla → ate.'},
       ' a sandwich alone. In the evening, I ', {h:'go',a:['went'],ex:'Sırayla → went.'},
       ' to bed early. I ', {h:'never / have',a:['had never had'],ex:'O güne kadar → had never had.'},
-      ' such a bad day before!'
+      ' such a bad day before!',
+      ' The next morning I checked my alarm and understood the problem: I ', {h:'forget',a:['had forgotten'],ex:'Fark etmeden önce → had forgotten.'},
+      ' to set it! So I ', {h:'buy',a:['bought'],ex:'Sırayla → bought.'},
+      ' a new alarm clock that afternoon.'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -474,7 +490,9 @@ const SECTIONS = [
     {p:'Daha önce hiç kar görmemişti.', a:['She had never seen snow before.','He had never seen snow before.','She\'d never seen snow before.','He\'d never seen snow before.'], ex:'had never seen.'},
     {p:'Anahtarımı kaybettiğim için içeri giremedim.', a:['I couldn\'t get in because I had lost my key.','I couldn\'t get in because I\'d lost my key.','I could not get in because I had lost my key.','I couldn\'t go in because I had lost my key.','I couldn\'t get inside because I had lost my key.'], ex:'had lost.'},
     {p:'Filmi daha önce izlemiş miydin?', a:['Had you seen the film before?','Had you watched the film before?','Had you seen the movie before?','Had you watched the movie before?'], ex:'Had you seen…?'},
-    {p:'Döndüğümüzde biri evimize girmişti.', a:['When we got back, someone had broken into our house.','When we came back, someone had broken into our house.','When we returned, someone had broken into our house.','When we got back someone had broken into our house.','When we came back someone had broken into our house.'], ex:'had broken into.'}
+    {p:'Döndüğümüzde biri evimize girmişti.', a:['When we got back, someone had broken into our house.','When we came back, someone had broken into our house.','When we returned, someone had broken into our house.','When we got back someone had broken into our house.','When we came back someone had broken into our house.'], ex:'had broken into.'},
+    {p:'Eve geldiğimde annem çoktan yemek yapmıştı.', a:['When I got home, my mum had already cooked dinner.','When I got home, my mother had already cooked dinner.','When I came home, my mum had already cooked dinner.','When I got home, my mum had already made dinner.','When I came home, my mother had already made dinner.','When I got home my mum had already cooked dinner.'], ex:'had already cooked.'},
+    {p:'Onu tanımadım çünkü çok değişmişti.', a:['I didn\'t recognise him because he had changed a lot.','I didn\'t recognise her because she had changed a lot.','I didn\'t recognize him because he had changed a lot.','I didn\'t recognize her because she had changed a lot.','I didn\'t recognise him because he\'d changed a lot.','I didn\'t recognise her because she\'d changed a lot.'], ex:'had changed.'}
   ]}
 ];
 
