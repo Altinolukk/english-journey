@@ -460,7 +460,7 @@ const SECTIONS = [
     {t:['I\'ve been','to Paris','last year.'], w:0, fix:'I <b>went</b> to Paris last year.', ex:'last year → Past Simple.'},
     {t:['It\'s','the first time','I eat','sushi.'], w:2, fix:'It\'s the first time <b>I\'ve eaten</b> sushi.', ex:'first time + Present Perfect.'},
     {t:['Ever','have you','seen','snow?'], w:0, fix:'Have you <b>ever</b> seen snow?', ex:'ever → have ile V3 arasına.'},
-    {t:['I\'ve been','in','Italy','twice.'], w:1, fix:'I\'ve been <b>to</b> Italy twice.', ex:'Ziyaret → been to.'},
+    {t:['This is','the third time','she has','lose','her keys.'], w:3, fix:'This is the third time she has <b>lost</b> her keys.', ex:'has + V3 → lost.'},
     {t:['She','has','never','flew','in a plane.'], w:3, fix:'She has never <b>flown</b> in a plane.', ex:'fly → flown.'},
     {t:['It\'s','the best','pizza','I ever eat.'], w:3, fix:'It\'s the best pizza <b>I\'ve ever eaten</b>.', ex:'I\'ve ever + V3.'},
     {t:['I','didn\'t see','him','since Monday.'], w:1, fix:'I <b>haven\'t seen</b> him since Monday.', ex:'since → Present Perfect.'}
@@ -525,12 +525,21 @@ let qCounter=0;
 
 function norm(s){
   s=(s||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/é/g,'e');
-  s=s.replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not')
-     .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/\b(he|she|it|what|where|who|that|there|how)'s\b/g,'$1 is');
+  s=s.replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not')
+     .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will');
   s=s.replace(/[.,!?;:"—–-]/g,' ').replace(/\s+/g,' ').trim();
   return s;
 }
-const match=(v,arr)=>arr.some(a=>norm(a)===norm(v));
+/* 's = is / has (ya da iyelik), 'd = had / would: tüm olası açılımlar */
+function variants(v){
+  const base=norm(v);const parts=base.split(/('s|'d)\b/);let out=[''];
+  for(let k=0;k<parts.length;k++){const p=parts[k];
+    const opts=p==="'s"?["'s",' is',' has']:p==="'d"?["'d",' had',' would']:[p];
+    const nx=[];for(const o of out)for(const q of opts){nx.push(o+q);if(nx.length>256)break;}out=nx;}
+  return new Set(out.map(x=>x.replace(/\s+/g,' ').trim()));
+}
+const strictNorm=x=>(x||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"]/g,' ').replace(/\s+/g,' ').trim();
+const match=(v,arr,strict)=>{if(strict)return arr.some(a=>strictNorm(a)===strictNorm(v));const u=variants(v);return arr.some(a=>{for(const x of variants(a))if(u.has(x))return true;return false;});};
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
@@ -594,7 +603,7 @@ R.fill=(sec,it,box)=>{
   const act=el('div','actions'),chk=el('button','check','Kontrol et'),show=el('button','ghost','Cevabı göster'),exp=el('div','exp');
   const done=(ok)=>{inp.disabled=true;chk.disabled=true;show.disabled=true;inp.classList.add(ok?'ok':'no');
     showExp(exp,ok,ok?null:'<b>'+esc(it.a[0])+'</b>'+(it.a.length>1&&/not|am /.test(it.a[0])?'':''),it.ex,it.rule);award(sec,box,ok?1:0,1);};
-  chk.onclick=()=>{if(!inp.value.trim()){inp.focus();return;}done(match(inp.value,it.a));};
+  chk.onclick=()=>{if(!inp.value.trim()){inp.focus();return;}done(match(inp.value,it.a,it.strict));};
   show.onclick=()=>{inp.value=it.a[0];done(false);};
   inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();if(inp.disabled)return;chk.click();if(inp.disabled)focusNext(inp);}};
   act.append(chk,show);box.append(qt,act,exp);register(sec,1);

@@ -334,7 +334,7 @@ const SECTIONS = [
     {s:'This soup tastes awful. I ___ it.', h:'not / finish', a:['am not going to finish'], ex:'I\'m not going to finish.'},
     {s:'___ anything? — No, I\'m not hungry.', h:'you / eat', a:['Are you going to eat'], ex:'Are you going to eat…?'},
     {s:'What ___ with all that money?', h:'Kaan / do', a:['is Kaan going to do'], ex:'What is Kaan going to do…?'},
-    {s:'They ___ the party. They\'re too tired.', h:'not / come', a:['are not going to come'], ex:'They aren\'t going to come.'},
+    {s:'They ___ to the party. They\'re too tired.', h:'not / come', a:['are not going to come'], ex:'They aren\'t going to come.'},
     {s:'He ___ for a new job. He hates this one.', h:'look', a:['is going to look'], ex:'He\'s going to look.'}
   ]},
 { id:'s2', title:'Hangisi Doğru?', level:1, type:'choice2',
@@ -369,7 +369,7 @@ const SECTIONS = [
 { id:'s5', title:'am doing mı, going to mu?', level:2, type:'choice2',
   desc:'Ayarlanmış plan → am doing · sadece karar → going to. (Fark küçük; burada en doğalını seç.)',
   items:[
-    {s:'I {\'m leaving|\'m going to leave} tomorrow at 9. I\'ve got my ticket.', a:0, ex:'Bilet var, ayarlanmış → \'m leaving.'},
+    {s:'I\'ve decided to sell my bike. I {put|\'m going to put} an advert online tonight.', a:1, ex:'Karar verildi → \'m going to put. (Present Simple gelecek planı için olmaz.)'},
     {s:'“Your car is dirty.” “I know. I {\'m washing|\'m going to wash} it.”', a:1, ex:'Karar, henüz ayarlanmadı → going to wash.'},
     {s:'I\'ve decided: I {\'m going to stop|\'m stopping} eating sugar.', a:0, ex:'Karar / niyet → going to stop.'},
     {s:'Look at that man on the ladder! He {\'s falling|\'s going to fall}!', a:1, ex:'Şimdiki işaretten tahmin → \'s going to fall.'}
@@ -408,11 +408,11 @@ const SECTIONS = [
 { id:'s9', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
   items:[
-    {t:['I','going to','buy','a new phone.'], w:1, fix:'I <b>\'m going to</b> buy a new phone.', ex:'am unutulmaz.'},
+    {t:['I','going to','buy','a new phone.'], w:1, fix:'<b>I\'m going to</b> buy a new phone.', ex:'am unutulmaz.'},
     {t:['She\'s','going to','buying','a car.'], w:2, fix:'She\'s going to <b>buy</b> a car.', ex:'to + yalın fiil.'},
     {t:['What','you are','going to','do?'], w:1, fix:'What <b>are you</b> going to do?', ex:'Soru sırası.'},
     {t:['I\'m','going to call','you yesterday,','but I forgot.'], w:0, fix:'I <b>was</b> going to call you yesterday, but I forgot.', ex:'Gerçekleşmeyen niyet → was.'},
-    {t:['Look at the sky!','It','will going to','rain.'], w:2, fix:'It <b>\'s going to</b> rain.', ex:'will + going to olmaz.'},
+    {t:['Look at the sky!','It','will going to','rain.'], w:2, fix:'<b>It\'s going to</b> rain.', ex:'will + going to olmaz.'},
     {t:['He\'s','going to','plays','football.'], w:2, fix:'He\'s going to <b>play</b> football.', ex:'to + yalın fiil.'}
   ]},
 { id:'s10', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
@@ -467,12 +467,21 @@ let qCounter=0;
 
 function norm(s){
   s=(s||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/é/g,'e');
-  s=s.replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/n't\b/g,' not')
-     .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/\b(he|she|it|what|where|who|that|there|how)'s\b/g,'$1 is');
+  s=s.replace(/\bcan't\b/g,'cannot').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not')
+     .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will');
   s=s.replace(/[.,!?;:"—–-]/g,' ').replace(/\s+/g,' ').trim();
   return s;
 }
-const match=(v,arr)=>arr.some(a=>norm(a)===norm(v));
+/* 's = is / has (ya da iyelik), 'd = had / would: tüm olası açılımlar */
+function variants(v){
+  const base=norm(v);const parts=base.split(/('s|'d)\b/);let out=[''];
+  for(let k=0;k<parts.length;k++){const p=parts[k];
+    const opts=p==="'s"?["'s",' is',' has']:p==="'d"?["'d",' had',' would']:[p];
+    const nx=[];for(const o of out)for(const q of opts){nx.push(o+q);if(nx.length>256)break;}out=nx;}
+  return new Set(out.map(x=>x.replace(/\s+/g,' ').trim()));
+}
+const strictNorm=x=>(x||'').toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.,!?;:"]/g,' ').replace(/\s+/g,' ').trim();
+const match=(v,arr,strict)=>{if(strict)return arr.some(a=>strictNorm(a)===strictNorm(v));const u=variants(v);return arr.some(a=>{for(const x of variants(a))if(u.has(x))return true;return false;});};
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function el(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
@@ -536,7 +545,7 @@ R.fill=(sec,it,box)=>{
   const act=el('div','actions'),chk=el('button','check','Kontrol et'),show=el('button','ghost','Cevabı göster'),exp=el('div','exp');
   const done=(ok)=>{inp.disabled=true;chk.disabled=true;show.disabled=true;inp.classList.add(ok?'ok':'no');
     showExp(exp,ok,ok?null:'<b>'+esc(it.a[0])+'</b>'+(it.a.length>1&&/not|am /.test(it.a[0])?'':''),it.ex,it.rule);award(sec,box,ok?1:0,1);};
-  chk.onclick=()=>{if(!inp.value.trim()){inp.focus();return;}done(match(inp.value,it.a));};
+  chk.onclick=()=>{if(!inp.value.trim()){inp.focus();return;}done(match(inp.value,it.a,it.strict));};
   show.onclick=()=>{inp.value=it.a[0];done(false);};
   inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();if(inp.disabled)return;chk.click();if(inp.disabled)focusNext(inp);}};
   act.append(chk,show);box.append(qt,act,exp);register(sec,1);
