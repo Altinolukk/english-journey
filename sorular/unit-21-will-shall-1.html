@@ -334,7 +334,8 @@ const SECTIONS = [
     {q:'My car won\'t start.', o:['Teklif','Söz','Rica','Reddetmek'], a:3, ex:'won\'t = çalışmıyor, “reddediyor”.'},
     {q:'I won\'t tell anyone what happened.', o:['Teklif','Söz','Rica','Reddetmek'], a:1, ex:'Kimseye söylemeyeceğim → söz.'},
     {q:'She\'s angry. She won\'t talk to me.', o:['Teklif','Söz','Rica','Reddetmek'], a:3, ex:'Konuşmak istemiyor → reddetmek.'},
-    {q:'You look tired. I\'ll cook dinner tonight.', o:['Teklif','Söz','Rica','Reddetmek'], a:0, ex:'Yardım önermek → teklif.'}
+    {q:'You look tired. I\'ll cook dinner tonight.', o:['Teklif','Söz','Rica','Reddetmek'], a:0, ex:'Yardım önermek → teklif.'},
+    {q:'Don\'t worry, I\'ll be there on time. I promise.', o:['Teklif','Söz','Rica','Reddetmek'], a:1, ex:'I promise → söz.'}
   ]},
 { id:'s2', title:'Anlık Karar: I\'ll', level:1, type:'fill',
   desc:'Konuşma anında karar veriyorsun. I\'ll + fiil ile yaz.',
@@ -344,7 +345,11 @@ const SECTIONS = [
     {s:'“Did you reply to Ayşe?” “Oh no, I forgot! I ___ it now.”', h:'do', a:['will do'], ex:'I\'ll do.'},
     {s:'The phone\'s ringing. — I ___ it!', h:'get', a:['will get'], ex:'I\'ll get it.'},
     {s:'I\'m a bit hungry. I think I ___ a sandwich.', h:'make', a:['will make'], ex:'I think I\'ll make.'},
-    {s:'You\'re busy, so I ___ long.', h:'not / stay', a:['will not stay'], ex:'I won\'t stay.'}
+    {s:'You\'re busy, so I ___ long.', h:'not / stay', a:['will not stay'], ex:'I won\'t stay.'},
+    {s:'“There\'s no milk.” “Oh, I ___ some on my way home.”', h:'buy', a:['will buy'], ex:'I\'ll buy.'},
+    {s:'“Pizza or pasta?” “Hmm… I ___ the pasta, please.”', h:'have', a:['will have'], ex:'I\'ll have.'},
+    {s:'I\'m really tired. I don\'t think I ___ to the gym today.', h:'go', a:['will go'], ex:'don\'t think I\'ll go.'},
+    {s:'It\'s very cold outside. I think I ___ my coat.', h:'take', a:['will take'], ex:'I think I\'ll take.'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'Anlık karar / teklif → I\'ll. Present Simple burada olmaz.',
@@ -354,7 +359,9 @@ const SECTIONS = [
     {s:'I {don\'t think I\'ll|think I won\'t} go out tonight. I\'m tired.', a:0, ex:'Olumsuzluk think\'e gelir → I don\'t think I\'ll.'},
     {s:'I {won\'t|willn\'t} tell anyone. I promise.', a:0, ex:'will not → won\'t.'},
     {s:'{Will|Do} you please turn the music down?', a:0, ex:'Rica → Will you…?'},
-    {s:'“Can you give this to Mert?” “Sure, {I give|I\'ll give} it to him at lunch.”', a:1, ex:'Kabul → I\'ll give.'}
+    {s:'“Can you give this to Mert?” “Sure, {I give|I\'ll give} it to him at lunch.”', a:1, ex:'Kabul → I\'ll give.'},
+    {s:'“I can\'t open this jar.” “Give it to me. {I\'ll try|I try}.”', a:0, ex:'Teklif → I\'ll try.'},
+    {s:'{Shall|Will} I make some tea?', a:0, ex:'Teklif → Shall I.'}
   ]},
 { id:'s4', title:'Şimdi mi, Önceden mi?', level:2, type:'choice2',
   desc:'Karar şimdi verildiyse will, önceden verildiyse going to / am doing.',
@@ -373,7 +380,10 @@ const SECTIONS = [
     {s:'My laptop ___. I think the battery\'s dead.', h:'turn on', a:['will not turn on'], ex:'won\'t turn on.'},
     {s:'The door ___. It\'s stuck.', h:'open', a:['will not open'], ex:'won\'t open.'},
     {s:'My little brother ___ his vegetables.', h:'eat', a:['will not eat'], ex:'won\'t eat.'},
-    {s:'I keep asking my sister to help, but she ___.', h:'help', a:['will not help'], ex:'won\'t help.'}
+    {s:'I keep asking my sister to help, but she ___.', h:'help', a:['will not help'], ex:'won\'t help.'},
+    {s:'The baby ___. She isn\'t tired at all.', h:'sleep', a:['will not sleep'], ex:'won\'t sleep.'},
+    {s:'This key ___ in the lock. Is it the right one?', h:'turn', a:['will not turn'], ex:'won\'t turn.'},
+    {s:'My cat ___ the new food. She just looks at it.', h:'eat', a:['will not eat'], ex:'won\'t eat.'}
   ]},
 { id:'s6', title:'Shall I / Shall we', level:2, type:'write',
   desc:'Teklif ya da öneri için Shall I…? / Shall we…? ile soru kur.',
@@ -382,7 +392,8 @@ const SECTIONS = [
     {p:'Arkadaşına yürüyüşe çıkmayı öner. <b>(go / for a walk)</b>', a:['Shall we go for a walk?'], ex:'Shall we…?'},
     {p:'Ne pişireceğini bilmiyorsun, fikir sor. <b>(what / cook)</b>', a:['What shall I cook?'], ex:'What shall I…?'},
     {p:'Bu akşam nerede yemek yiyeceğinizi sor. <b>(where / eat / tonight)</b>', a:['Where shall we eat tonight?'], ex:'Where shall we…?'},
-    {p:'Arkadaşın yorgun görünüyor. Ona kahve yapmayı teklif et. <b>(make / you / a coffee)</b>', a:['Shall I make you a coffee?','Shall I make a coffee for you?'], ex:'Shall I…?'}
+    {p:'Arkadaşın yorgun görünüyor. Ona kahve yapmayı teklif et. <b>(make / you / a coffee)</b>', a:['Shall I make you a coffee?','Shall I make a coffee for you?'], ex:'Shall I…?'},
+    {p:'Arkadaşına bu akşam ne yapacağınızı sor. <b>(what / do / tonight)</b>', a:['What shall we do tonight?','What shall we do this evening?'], ex:'What shall we…?'}
   ]},
 { id:'s7', title:'Shall I mı, Will you mı?', level:2, type:'choice2',
   desc:'Ben yapayım mı? → Shall I · Sen yapar mısın? → Will you.',
@@ -412,7 +423,8 @@ const SECTIONS = [
     {tiles:['I','don\'t','think','I\'ll','go.'], a:['I don\'t think I\'ll go.'], tr:'Gideceğimi sanmıyorum.', ex:'don\'t think I\'ll.'},
     {tiles:['Shall','I','open','the window?'], a:['Shall I open the window?'], tr:'Pencereyi açayım mı?', ex:'Teklif.'},
     {tiles:['The','door','won\'t','open.'], a:['The door won\'t open.'], tr:'Kapı açılmıyor.', ex:'won\'t = reddetmek.'},
-    {tiles:['Will','you','turn','the music','down?'], a:['Will you turn the music down?'], tr:'Müziğin sesini kısar mısın?', ex:'Rica.'}
+    {tiles:['Will','you','turn','the music','down?'], a:['Will you turn the music down?'], tr:'Müziğin sesini kısar mısın?', ex:'Rica.'},
+    {tiles:['What','shall','we','do','tonight?'], a:['What shall we do tonight?'], tr:'Bu akşam ne yapalım?', ex:'What shall we…?'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -422,7 +434,10 @@ const SECTIONS = [
     {t:['Do I','open','the window?'], w:0, fix:'<b>Shall I</b> open the window?', ex:'Teklif → Shall I.'},
     {t:['I\'ll not','tell','anyone.'], w:0, fix:'I <b>won\'t</b> tell anyone.', ex:'won\'t.'},
     {t:['I think','I won\'t','go out tonight.'], w:1, fix:'I <b>don\'t think I\'ll</b> go out tonight.', ex:'Olumsuzluk think\'e gelir.'},
-    {t:['Will you','work','tomorrow?','I need your help.'], w:0, fix:'<b>Are you working</b> tomorrow?', ex:'Plan sorusu → Present Continuous.'}
+    {t:['Will you','work','tomorrow?','I need your help.'], w:0, fix:'<b>Are you working</b> tomorrow?', ex:'Plan sorusu → Present Continuous.'},
+    {t:['Shall','you','help me','with this box?'], w:0, fix:'<b>Will</b> you help me with this box?', ex:'Sen yapar mısın? → Will you.'},
+    {t:['The car','doesn\'t want','start','this morning.'], w:1, fix:'The car <b>won\'t</b> start this morning.', ex:'Reddetmek → won\'t.'},
+    {t:['“What would you like?”','“I','take','the soup, please.”'], w:2, fix:'“I<b>\'ll have</b> the soup, please.”', ex:'Anlık karar → I\'ll have.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle doğru ve doğal mı?',
@@ -433,7 +448,10 @@ const SECTIONS = [
     {s:'My computer won\'t work. Can you look at it?', ok:true, ex:'Doğru. won\'t = çalışmıyor.'},
     {s:'Thanks for lending me the book. I give it back tomorrow.', ok:false, fix:'Thanks for lending me the book. I\'ll give it back tomorrow.', ex:'Söz → I\'ll.'},
     {s:'Will you please stop talking?', ok:true, ex:'Doğru. Rica.'},
-    {s:'“What would you like?” “I have the fish, please.”', ok:false, fix:'“I\'ll have the fish, please.”', ex:'Anlık karar → I\'ll have.'}
+    {s:'“What would you like?” “I have the fish, please.”', ok:false, fix:'“I\'ll have the fish, please.”', ex:'Anlık karar → I\'ll have.'},
+    {s:'Shall we go to the beach this afternoon?', ok:true, ex:'Doğru. Öneri.'},
+    {s:'I think I won\'t come to the party.', ok:false, fix:'I don\'t think I\'ll come to the party.', ex:'Olumsuzluk think\'e gelir.'},
+    {s:'Don\'t worry about the dishes. I\'ll do them.', ok:true, ex:'Doğru. Teklif.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Bir kafede. I\'ll, won\'t, shall ya da Present Continuous?',
@@ -446,7 +464,10 @@ const SECTIONS = [
       ' to Ankara tomorrow. I\'ve got my ticket. — Ece: Really? Can you take this book to my sister? — Deniz: Sure, I ', {h:'give',a:['will give'],ex:'Kabul → I\'ll give.'},
       ' it to her. — Ece: Thanks! Oh no, my phone ', {h:'not / work',a:['will not work'],ex:'Reddediyor → won\'t work.'},
       '. ', {h:'you / lend',a:['Will you lend'],ex:'Rica → Will you lend.'},
-      ' me yours for a minute?'
+      ' me yours for a minute?',
+      ' — Deniz: Of course. And don\'t worry about the bill. I ', {h:'pay',a:['will pay'],ex:'Teklif → I\'ll pay.'},
+      '. — Ece: Thanks! I ', {h:'pay',a:['will pay'],ex:'Söz → I\'ll pay.'},
+      ' you back tomorrow, I promise.'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -457,7 +478,9 @@ const SECTIONS = [
     {p:'Kimseye söylemeyeceğim. Söz veriyorum.', a:['I won\'t tell anyone. I promise.','I will not tell anyone. I promise.'], ex:'won\'t tell.'},
     {p:'Arabam çalışmıyor.', a:['My car won\'t start.','My car won\'t work.'], ex:'won\'t start.'},
     {p:'Bu akşam nerede yiyelim?', a:['Where shall we eat tonight?','Where shall we eat this evening?'], ex:'Where shall we…?'},
-    {p:'Müziğin sesini kısar mısın?', a:['Will you turn the music down?','Will you turn down the music?','Will you please turn the music down?','Will you please turn down the music?'], ex:'Will you…?'}
+    {p:'Müziğin sesini kısar mısın?', a:['Will you turn the music down?','Will you turn down the music?','Will you please turn the music down?','Will you please turn down the music?'], ex:'Will you…?'},
+    {p:'Çantan ağır görünüyor. Ben taşırım.', a:['Your bag looks heavy. I\'ll carry it.','Your bag looks heavy. I will carry it.','Your bag looks heavy. I\'ll carry it for you.','Your bag looks heavy. I will carry it for you.'], ex:'Teklif → I\'ll carry.'},
+    {p:'Sanırım bir sandviç yiyeceğim.', a:['I think I\'ll have a sandwich.','I think I will have a sandwich.','I think I\'ll eat a sandwich.','I think I will eat a sandwich.'], ex:'I think I\'ll have.'}
   ]}
 ];
 
