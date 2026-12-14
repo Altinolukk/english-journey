@@ -335,7 +335,9 @@ const SECTIONS = [
     {s:'We ___ for an hour when the bus finally came.', h:'wait', a:['had been waiting'], ex:'had been waiting.'},
     {s:'I was out of breath because I ___.', h:'run', a:['had been running'], ex:'run → running (n ikilenir).'},
     {s:'He ___ well for some time, so he went to the doctor.', h:'not / feel', a:['had not been feeling'], ex:'hadn\'t been feeling.'},
-    {s:'How long ___ there when you met her?', h:'you / live', a:['had you been living'], ex:'Soru: had + özne + been + -ing.'}
+    {s:'How long ___ there when you met her?', h:'you / live', a:['had you been living'], ex:'Soru: had + özne + been + -ing.'},
+    {s:'The kitchen smelled of cake. Mum ___.', h:'bake', a:['had been baking'], ex:'had been baking.'},
+    {s:'Her hands were dirty because she ___ in the garden.', h:'work', a:['had been working'], ex:'had been working.'}
   ]},
 { id:'s2', title:'İzden Sebebe', level:1, type:'mcq',
   desc:'Geçmişteki durumun sebebi ne? Doğru seçeneği bul.',
@@ -345,7 +347,9 @@ const SECTIONS = [
     {q:'The kids were very dirty.', o:['They had been playing in the garden.','They have been playing in the garden.','They had played in the garden tomorrow.'], a:0, ex:'had been playing.'},
     {q:'My eyes are sore right now.', o:['I had been looking at a screen all day.','I\'ve been looking at a screen all day.','I look at a screen yesterday.'], a:1, ex:'are (şimdi) → '+PRC+'. Dikkat: burada durum şimdi!'},
     {q:'Ali was exhausted when he got home.', o:['He had been studying for 10 hours.','He has been studying for 10 hours.','He is studying for 10 hours.'], a:0, ex:'was → had been studying.'},
-    {q:'The kitchen smelled wonderful.', o:['Mum has been baking.','Mum had been baking.','Mum bakes.'], a:1, ex:'smelled → had been baking.'}
+    {q:'The kitchen smelled wonderful.', o:['Mum has been baking.','Mum had been baking.','Mum bakes.'], a:1, ex:'smelled → had been baking.'},
+    {q:'Kerem\'s face was red and he was sweating.', o:['He had been running.','He has been running.','He runs.'], a:0, ex:'was → had been running.'},
+    {q:'The room smelled of smoke.', o:['Someone has been smoking.','Someone had been smoking.','Someone smokes tomorrow.'], a:1, ex:'smelled → had been smoking.'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'Kalıbın doğru hâlini seç.',
@@ -355,7 +359,9 @@ const SECTIONS = [
     {s:'She {has|had} been working all day when I called her.', a:1, ex:'when I called (geçmiş) → had.'},
     {s:'We\'d {been playing|played been} tennis for 30 minutes when it started to rain.', a:0, ex:'had been playing.'},
     {s:'{Had|Have} you been waiting long when the doctor came?', a:0, ex:'Geçmiş → Had.'},
-    {s:'My grandmother {hadn\'t been|wasn\'t been} feeling well for weeks.', a:0, ex:'hadn\'t been feeling.'}
+    {s:'My grandmother {hadn\'t been|wasn\'t been} feeling well for weeks.', a:0, ex:'hadn\'t been feeling.'},
+    {s:'How long {had you been|have you been} working there when you left?', a:0, ex:'when you left (geçmiş) → had you been.'},
+    {s:'They had been {argue|arguing} for hours when I arrived.', a:1, ex:'been + -ing.'}
   ]},
 { id:'s4', title:'Ne Kadar Süredir?', level:2, type:'fill',
   desc:'Bir şey olduğunda diğeri ne kadar süredir devam ediyordu? had been -ing veya Past Simple yaz.',
@@ -366,7 +372,10 @@ const SECTIONS = [
     {s:'I ___ for two hours when I realised I was on the wrong road.', h:'drive', a:['had been driving'], ex:'drive → driving.'},
     {s:'The baby ___ for twenty minutes when her mother came back.', h:'cry', a:['had been crying'], ex:'had been crying.'},
     {s:'They had been talking on the phone for an hour when the battery ___.', h:'die', a:['died'], ex:'Kesen an → died.'},
-    {s:'How long ___ English when you moved to London?', h:'you / learn', a:['had you been learning'], ex:'How long had you been learning…?'}
+    {s:'How long ___ English when you moved to London?', h:'you / learn', a:['had you been learning'], ex:'How long had you been learning…?'},
+    {s:'We ___ for three hours when we finally found a hotel.', h:'walk', a:['had been walking'], ex:'had been walking.'},
+    {s:'Ece ___ the piano for five years when she gave her first concert.', h:'play', a:['had been playing'], ex:'had been playing.'},
+    {s:'I had been reading for an hour when I ___ asleep.', h:'fall', a:['fell'], ex:'Kesen an → fell.'}
   ]},
 { id:'s5', title:'have been -ing mi, had been -ing mi?', level:2, type:'choice2',
   desc:'Şimdiye kadar mı, geçmişteki bir ana kadar mı?',
@@ -388,7 +397,8 @@ const SECTIONS = [
     {s:'Nisa {was lying|had been lying} on the sofa when I came in.', a:0, ex:'Geldiğim anda → was lying.'},
     {s:'Nisa was tired because she {was cleaning|had been cleaning} the house all morning.', a:1, ex:'Önceden → had been cleaning.'},
     {s:'When I arrived at the party, everybody {was dancing|had been dancing}. I joined them.', a:0, ex:'Vardığımda devam ediyordu → was dancing.'},
-    {s:'When I arrived at the party, everybody was sitting down and looked tired. They {were dancing|had been dancing}.', a:1, ex:'Önceden dans etmişler, artık oturuyorlar → had been dancing.'}
+    {s:'When I arrived at the party, everybody was sitting down and looked tired. They {were dancing|had been dancing}.', a:1, ex:'Önceden dans etmişler, artık oturuyorlar → had been dancing.'},
+    {s:'When I phoned Can, he {was having|had been having} dinner, so he couldn\'t talk.', a:0, ex:'Aradığım anda → was having.'}
   ]},
 { id:'s7', title:'Durum Fiilleri ve had done', level:2, type:'choice2',
   desc:'know, like, have (sahip olmak) continuous olmaz. Bitmiş sonuçta da had + V3 gelir.',
@@ -420,7 +430,8 @@ const SECTIONS = [
     {tiles:['I','was','tired','because','I\'d','been','working','hard.'], a:['I was tired because I\'d been working hard.'], tr:'Çok çalıştığım için yorgundum.', ex:'I\'d = I had.'},
     {tiles:['How long','had','you','been','waiting?'], a:['How long had you been waiting?'], tr:'Ne kadar süredir bekliyordun?', ex:'Soru kalıbı.'},
     {tiles:['She','hadn\'t','been','sleeping','well.'], a:['She hadn\'t been sleeping well.'], tr:'İyi uyuyamıyordu.', ex:'Olumsuz.'},
-    {tiles:['We','had','known','each other','for years.'], a:['We had known each other for years.'], tr:'Yıllardır birbirimizi tanıyorduk.', ex:'know → had known.'}
+    {tiles:['We','had','known','each other','for years.'], a:['We had known each other for years.'], tr:'Yıllardır birbirimizi tanıyorduk.', ex:'know → had known.'},
+    {tiles:['Her','hands','were','dirty.','She\'d','been','gardening.'], a:['Her hands were dirty. She\'d been gardening.'], tr:'Elleri kirliydi. Bahçe işi yapıyormuş.', ex:'İz → had been -ing.'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -431,7 +442,9 @@ const SECTIONS = [
     {t:['We','had been knowing','each other','for years.'], w:1, fix:'We <b>had known</b> each other for years.', ex:'know → continuous olmaz.'},
     {t:['Bora is','out of breath.','He\'d been','running.'], w:2, fix:'Bora is out of breath. <b>He\'s been</b> running.', ex:'is → şimdi → Present Perfect Continuous.'},
     {t:['It had been raining all night,','so the ground','had been','wet in the morning.'], w:2, fix:'It had been raining all night, so the ground <b>was</b> wet in the morning.', ex:'O sabahki durum → was (wet bir eylem değil, durum).'},
-    {t:['He','had been read','for two hours.'], w:1, fix:'He <b>had been reading</b> for two hours.', ex:'been + -ing.'}
+    {t:['He','had been read','for two hours.'], w:1, fix:'He <b>had been reading</b> for two hours.', ex:'been + -ing.'},
+    {t:['When I met him,','he','has been living','in Ankara for two years.'], w:2, fix:'When I met him, he <b>had been living</b> in Ankara for two years.', ex:'Geçmiş an → had been living.'},
+    {t:['I','had been','believing','his story','for years.'], w:2, fix:'I <b>had believed</b> his story for years.', ex:'believe → durum fiili, continuous olmaz.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle dilbilgisi ve anlam açısından doğru mu?',
@@ -443,7 +456,9 @@ const SECTIONS = [
     {s:'How long had they been living there before they moved?', ok:true, ex:'Doğru.'},
     {s:'He had been owning the shop for 20 years.', ok:false, fix:'He had owned the shop for 20 years.', ex:'own → durum fiili.'},
     {s:'My mum went to the doctor. She hadn\'t been feeling well for a while.', ok:true, ex:'Doğru.'},
-    {s:'When I looked out, it had been snowing. Everything was white and it was still snowing.', ok:false, fix:'When I looked out, it was snowing. Everything was white.', ex:'Hâlâ yağıyorsa o anda devam ediyor → was snowing.'}
+    {s:'When I looked out, it had been snowing. Everything was white and it was still snowing.', ok:false, fix:'When I looked out, it was snowing. Everything was white.', ex:'Hâlâ yağıyorsa o anda devam ediyor → was snowing.'},
+    {s:'The children were tired because they had been swimming all afternoon.', ok:true, ex:'Doğru.'},
+    {s:'She had been knowing the answer, but she didn\'t say anything.', ok:false, fix:'She had known the answer, but she didn\'t say anything.', ex:'know → durum fiili.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Bir maç günü. had been -ing, had done, was -ing ya da Past Simple?',
@@ -456,7 +471,11 @@ const SECTIONS = [
       ' each other since primary school, so he forgave me quickly. Our team ', {h:'not / win',a:['had not won'],ex:'Bitmiş sonuç (kaç maç) → hadn\'t won.'},
       ' a match for months, but that day we ', {h:'win',a:['won'],ex:'Past Simple → won.'},
       ' 3–1. After the match we ', {h:'go',a:['went'],ex:'Sırayla → went.'},
-      ' home, tired but happy.'
+      ' home, tired but happy.',
+      ' At home, my mum saw my face and laughed. She knew I ', {h:'shout',a:['had been shouting'],ex:'Eve gelmeden önce süren eylem → had been shouting.'},
+      ' all afternoon because my voice was gone. I ', {h:'never / feel',a:['had never felt'],ex:'O güne kadar → had never felt.'},
+      ' so happy after a match. While she ', {h:'make',a:['was making'],ex:'O anda süren → was making.'},
+      ' dinner, I fell asleep on the sofa.'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -467,7 +486,9 @@ const SECTIONS = [
     {p:'Otobüs geldiğinde bir saattir bekliyorduk.', a:['We had been waiting for an hour when the bus came.','We\'d been waiting for an hour when the bus came.','When the bus came, we had been waiting for an hour.','When the bus came we had been waiting for an hour.'], ex:'had been waiting.'},
     {p:'Gözleri kırmızıydı. Ağlıyormuş.', a:['Her eyes were red. She had been crying.','His eyes were red. He had been crying.','Her eyes were red. She\'d been crying.','His eyes were red. He\'d been crying.'], ex:'had been crying.'},
     {p:'Yıllardır birbirimizi tanıyorduk.', a:['We had known each other for years.','We\'d known each other for years.'], ex:'know → had known (continuous olmaz).'},
-    {p:'Ne kadar süredir orada yaşıyordun?', a:['How long had you been living there?','How long had you lived there?'], ex:'How long had you been living there?'}
+    {p:'Ne kadar süredir orada yaşıyordun?', a:['How long had you been living there?','How long had you lived there?'], ex:'How long had you been living there?'},
+    {p:'Elleri boyalıydı. Duvarı boyuyormuş. (she)', a:['Her hands were covered in paint. She had been painting the wall.','Her hands were covered in paint. She\'d been painting the wall.','Her hands were painted. She had been painting the wall.','Her hands had paint on them. She had been painting the wall.','There was paint on her hands. She had been painting the wall.'], ex:'had been painting.'},
+    {p:'Işıklar söndüğünde iki saattir ders çalışıyordum.', a:['I had been studying for two hours when the lights went out.','I\'d been studying for two hours when the lights went out.','When the lights went out, I had been studying for two hours.','When the lights went out I had been studying for two hours.'], ex:'had been studying.'}
   ]}
 ];
 
