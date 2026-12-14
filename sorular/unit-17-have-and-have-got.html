@@ -347,7 +347,9 @@ const SECTIONS = [
     {p:'<b>Do you have any questions?</b>', a:['Have you got any questions?'], ex:'Do you have → Have you got.'},
     {p:'<b>She doesn\'t have a car.</b>', a:['She hasn\'t got a car.','She has not got a car.'], ex:'doesn\'t have → hasn\'t got.'},
     {p:'<b>I don\'t have time.</b>', a:['I haven\'t got time.','I have not got time.'], ex:'don\'t have → haven\'t got.'},
-    {p:'<b>Does your school have a gym?</b>', a:['Has your school got a gym?'], ex:'Does … have → Has … got.'}
+    {p:'<b>Does your school have a gym?</b>', a:['Has your school got a gym?'], ex:'Does … have → Has … got.'},
+    {p:'<b>My grandparents have a house by the sea.</b>', a:['My grandparents have got a house by the sea.','My grandparents\'ve got a house by the sea.'], ex:'have → have got.'},
+    {p:'<b>Does Mert have a cold?</b>', a:['Has Mert got a cold?'], ex:'Does … have → Has … got.'}
   ]},
 { id:'s3', title:'Hangisi Doğru?', level:1, type:'choice2',
   desc:'Kalıba dikkat: do + have mi, have + got mu?',
@@ -369,7 +371,11 @@ const SECTIONS = [
     {s:'I ___ my charger, so my phone died.', h:'not / have', a:['did not have'], ex:'didn\'t have.'},
     {s:'When I was young, we ___ a big garden.', h:'have', a:['had'], ex:'had.'},
     {s:'My grandparents ___ a TV until 1985.', h:'not / have', a:['did not have'], ex:'didn\'t have.'},
-    {s:'Defne had long hair, ___ she?', h:'?', a:['didn\'t'], strict:true, ex:'had → didn\'t she? (Soru etiketinde hep kısa hâl: “did not she” olmaz.)'}
+    {s:'Defne had long hair, ___ she?', h:'?', a:['didn\'t'], strict:true, ex:'had → didn\'t she? (Soru etiketinde hep kısa hâl: “did not she” olmaz.)'},
+    {s:'We ___ a car when I was a child, so we walked everywhere.', h:'not / have', a:['did not have'], ex:'didn\'t have (hadn\'t got ✗).'},
+    {s:'My grandfather ___ a beard when he was young.', h:'have', a:['had'], ex:'had.'},
+    {s:'___ any pets when you lived in Ankara?', h:'you / have', a:['Did you have'], ex:'Did you have…?'},
+    {s:'Our old flat ___ a balcony, but our new one does.', h:'not / have', a:['did not have'], ex:'didn\'t have.'}
   ]},
 { id:'s5', title:'Eylem have: Kalıbı Bul', level:2, type:'mcq',
   desc:'have + hangi kelime?',
@@ -426,7 +432,8 @@ const SECTIONS = [
     {tiles:['She','doesn\'t','have','a','car.'], a:['She doesn\'t have a car.'], tr:'Arabası yok.', ex:'doesn\'t have.'},
     {tiles:['We\'re','having','a','great','time.'], a:['We\'re having a great time.'], tr:'Çok iyi vakit geçiriyoruz.', ex:'Eylem → -ing.'},
     {tiles:['What time','does','Eda','have','lunch?'], a:['What time does Eda have lunch?'], tr:'Eda saat kaçta öğle yemeği yer?', ex:'does … have.'},
-    {tiles:['Did','you','have','a','bike?'], a:['Did you have a bike?'], tr:'Bisikletin var mıydı?', ex:'Geçmiş → Did you have.'}
+    {tiles:['Did','you','have','a','bike?'], a:['Did you have a bike?'], tr:'Bisikletin var mıydı?', ex:'Geçmiş → Did you have.'},
+    {tiles:['I','didn\'t','have','time','yesterday.'], a:['I didn\'t have time yesterday.'], tr:'Dün vaktim yoktu.', ex:'Geçmiş → didn\'t have.'}
   ]},
 { id:'s10', title:'Hata Avı', level:3, type:'err',
   desc:'Her cümlede bir hata var. Hatalı kelimeye ya da kelime grubuna tıkla.',
@@ -437,7 +444,9 @@ const SECTIONS = [
     {t:['I\'ve got','a shower','every morning.'], w:0, fix:'<b>I have</b> a shower every morning.', ex:'Eylem → got yok.'},
     {t:['She','doesn\'t has','any pets.'], w:1, fix:'She <b>doesn\'t have</b> any pets.', ex:'doesn\'t + have.'},
     {t:['What time','has Eda','dinner?'], w:1, fix:'What time <b>does Eda have</b> dinner?', ex:'Eylem → does … have.'},
-    {t:['I','usually','haven\'t','breakfast.'], w:2, fix:'I <b>don\'t</b> usually <b>have</b> breakfast.', ex:'Eylem → don\'t have.'}
+    {t:['I','usually','haven\'t','breakfast.'], w:2, fix:'I <b>don\'t</b> usually <b>have</b> breakfast.', ex:'Eylem → don\'t have.'},
+    {t:['Has','your brother','a car?'], w:0, fix:'<b>Does</b> your brother <b>have</b> a car? / <b>Has</b> your brother <b>got</b> a car?', ex:'Has + özne + got ya da Does + özne + have.'},
+    {t:['We','are having','a big house','in Bursa.'], w:1, fix:'We <b>have</b> a big house in Bursa.', ex:'Sahiplik → -ing yok.'}
   ]},
 { id:'s11', title:'Doğru mu, Yanlış mı?', level:3, type:'tf',
   desc:'Cümle dilbilgisi açısından doğru mu?',
@@ -449,7 +458,9 @@ const SECTIONS = [
     {s:'I had got a cold last week.', ok:false, fix:'I had a cold last week.', ex:'Geçmiş → had.'},
     {s:'My sister\'s got three children.', ok:true, ex:'Doğru. \'s got = has got.'},
     {s:'Have you breakfast every day?', ok:false, fix:'Do you have breakfast every day?', ex:'Eylem → do you have.'},
-    {s:'She hasn\'t got much free time these days.', ok:true, ex:'Doğru.'}
+    {s:'She hasn\'t got much free time these days.', ok:true, ex:'Doğru.'},
+    {s:'They\'re having a baby in March.', ok:true, ex:'Doğru. have a baby = eylem → -ing olur.'},
+    {s:'Did you have got a bike when you were young?', ok:false, fix:'Did you have a bike when you were young?', ex:'Geçmişte got yok.'}
   ]},
 { id:'s12', title:'Okuma Parçası', level:3, type:'cloze',
   desc:'Bir mesaj. have\'in doğru hâlini yaz.',
@@ -462,7 +473,11 @@ const SECTIONS = [
       ' a rest because he ', {h:'have',a:['has','has got'],ex:'Hastalık (headache) → has / has got.'},
       ' a headache. Yesterday we ', {h:'not / have',a:['did not have'],ex:'Geçmiş olumsuz → didn\'t have.'},
       ' any trouble finding the valleys. ', {h:'you / have',a:['Did you have'],ex:'Geçmiş soru → Did you have.'},
-      ' a good weekend? Talk soon!'
+      ' a good weekend? Talk soon!',
+      ' P.S. Kerem says he ', {h:'not / have',a:['does not have','has not got'],ex:'Sahiplik olumsuz → doesn\'t have / hasn\'t got.'},
+      ' your new number. ', {h:'you / have',a:['Have you got','Do you have'],ex:'Sahiplik sorusu → Have you got / Do you have.'},
+      ' a new phone? And we ', {h:'have',a:['are having'],ex:'Planlanmış eylem → are having.'},
+      ' a party next Saturday — come!'
     ]}
   ]},
 { id:'s13', title:'Çeviri (Türkçe → İngilizce)', level:3, type:'write',
@@ -473,7 +488,9 @@ const SECTIONS = [
     {p:'Şu an duş alıyor. (he)', a:['He is having a shower now.','He\'s having a shower now.','He is having a shower at the moment.','He\'s having a shower at the moment.','He is having a shower right now.','He\'s having a shower right now.'], ex:'Eylem → is having.'},
     {p:'Genelde kahvaltı etmem.', a:['I don\'t usually have breakfast.','I usually don\'t have breakfast.','I do not usually have breakfast.'], ex:'don\'t have.'},
     {p:'Çocukken köpeğin var mıydı?', a:['Did you have a dog when you were a child?','Did you have a dog when you were a kid?','When you were a child, did you have a dog?','When you were a kid, did you have a dog?'], ex:'Did you have…?'},
-    {p:'Partide çok eğlendik.', a:['We had a lot of fun at the party.','We had a great time at the party.','We had a good time at the party.','We had fun at the party.','We had a really good time at the party.'], ex:'have fun / a good time.'}
+    {p:'Partide çok eğlendik.', a:['We had a lot of fun at the party.','We had a great time at the party.','We had a good time at the party.','We had fun at the party.','We had a really good time at the party.'], ex:'have fun / a good time.'},
+    {p:'Bir dakikan var mı?', a:['Have you got a minute?','Do you have a minute?'], ex:'Have you got / Do you have.'},
+    {p:'Dün araba kazası geçirdi. (he)', a:['He had a car accident yesterday.','He had an accident yesterday.','Yesterday he had a car accident.','Yesterday he had an accident.'], ex:'have an accident → had.'}
   ]}
 ];
 
