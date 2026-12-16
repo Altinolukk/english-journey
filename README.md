@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ünite-23%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
-  <img src="https://img.shields.io/badge/soru-2473-2346a8?style=flat-square" alt="Soru">
+  <img src="https://img.shields.io/badge/ünite-24%20%2F%20145-d2452b?style=flat-square" alt="Ünite">
+  <img src="https://img.shields.io/badge/soru-2584-2346a8?style=flat-square" alt="Soru">
   <img src="https://img.shields.io/badge/seviye-B1→B2-1d6b52?style=flat-square" alt="Seviye">
   <img src="https://img.shields.io/badge/dil-Türkçe%20anlatım-7a3b8f?style=flat-square" alt="Dil">
   <img src="https://img.shields.io/badge/lisans-CC%20BY--NC%204.0-a8641a?style=flat-square" alt="Lisans">
@@ -24,8 +24,8 @@
 ## İlerleme
 
 ```
-Ünite 23 / 145   ▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %16
-Soru   2473
+Ünite 24 / 145   ▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   %17
+Soru   2584
 ```
 
 ## 🗂️ Üniteler
@@ -55,6 +55,7 @@ Soru   2473
 | 🟩 | **21** | **will / shall (1)** · *tamam, ben yaparım!* | [PDF](konu-anlatimi/unit-21-will-shall-1.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-21-will-shall-1.html) |
 | 🟦 | **22** | **will / shall (2)** · *bence öyle olacak* | [PDF](konu-anlatimi/unit-22-will-shall-2.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-22-will-shall-2.html) |
 | 🟪 | **23** | **I will / I'm going to** · *karar ne zaman verildi?* | [PDF](konu-anlatimi/unit-23-will-vs-going-to.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-23-will-vs-going-to.html) |
+| 🟩 | **24** | **will be doing / will have done** · *gelecekte bir ana ışınlan* | [PDF](konu-anlatimi/unit-24-will-be-doing-will-have-done.pdf) | [Çöz →](https://altinolukk.github.io/english-journey/sorular/unit-24-will-be-doing-will-have-done.html) |
 
 ## Ek çalışmalar
 
